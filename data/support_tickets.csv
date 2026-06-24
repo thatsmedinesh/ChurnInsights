@@ -1,0 +1,948 @@
+ticket_id,customer_id,ticket_date,issue_category,resolution_status,resolution_days,severity
+8001,1001,2023-07-20,Other,Resolved,2,High
+8002,1001,2023-11-30,Billing,Pending,,Low
+8003,1004,2023-08-06,Technical,Resolved,2,High
+8004,1005,2023-10-18,Technical,Resolved,3,High
+8005,1007,2023-03-05,Technical,Resolved,4,High
+8006,1007,2023-01-02,Account,Resolved,2,High
+8007,1008,2023-09-14,Feature Request,Unresolved,,Low
+8008,1008,2023-09-27,Feature Request,Unresolved,,Low
+8009,1011,2023-11-21,Feature Request,Unresolved,,Medium
+8010,1014,2023-12-23,Technical,Resolved,4,Low
+8011,1015,2023-01-10,Other,Resolved,3,High
+8012,1015,2023-03-21,Other,Resolved,2,Medium
+8013,1015,2023-10-19,Billing,Pending,,Low
+8014,1016,2022-10-28,Technical,Resolved,2,High
+8015,1017,2023-11-05,Feature Request,Unresolved,,High
+8016,1019,2023-07-26,Billing,Resolved,2,Low
+8017,1020,2022-10-03,Billing,Resolved,2,High
+8018,1022,2023-10-06,Billing,Resolved,3,Medium
+8019,1023,2023-06-17,Billing,Pending,,Low
+8020,1024,2023-10-28,Feature Request,Unresolved,,Medium
+8021,1024,2022-10-18,Technical,Pending,,Low
+8022,1024,2023-12-09,Feature Request,Unresolved,,Low
+8023,1025,2022-04-02,Technical,Resolved,4,Low
+8024,1026,2023-09-13,Account,Resolved,3,Low
+8025,1026,2023-09-24,Feature Request,Unresolved,,Low
+8026,1027,2023-05-01,Other,Resolved,3,Low
+8027,1028,2023-06-02,Other,Resolved,2,High
+8028,1028,2023-11-11,Billing,Resolved,1,High
+8029,1030,2023-10-12,Billing,Resolved,1,Medium
+8030,1031,2023-09-21,Technical,Resolved,3,Low
+8031,1035,2022-12-21,Technical,Resolved,2,High
+8032,1035,2023-04-08,Other,Resolved,3,Medium
+8033,1037,2023-05-11,Billing,Resolved,2,Low
+8034,1039,2023-12-25,Technical,Pending,,Low
+8035,1039,2023-01-20,Billing,Resolved,2,Low
+8036,1040,2023-09-12,Feature Request,Unresolved,,High
+8037,1041,2023-01-31,Technical,Resolved,3,Low
+8038,1041,2023-11-06,Billing,Resolved,2,High
+8039,1043,2023-08-20,Billing,Resolved,1,High
+8040,1045,2023-03-30,Billing,Resolved,1,Medium
+8041,1046,2023-08-22,Feature Request,Unresolved,,High
+8042,1046,2023-12-13,Technical,Resolved,4,High
+8043,1050,2023-01-01,Account,Resolved,4,Low
+8044,1051,2023-08-03,Account,Resolved,2,Medium
+8045,1052,2023-12-30,Technical,Resolved,4,High
+8046,1055,2023-08-05,Technical,Pending,,Low
+8047,1055,2023-11-11,Billing,Resolved,2,Low
+8048,1056,2023-12-04,Other,Resolved,2,Low
+8049,1057,2022-07-12,Account,Resolved,4,Medium
+8050,1058,2023-11-29,Technical,Resolved,4,Low
+8051,1058,2023-11-18,Account,Resolved,3,Low
+8052,1059,2022-10-18,Technical,Pending,,Medium
+8053,1059,2022-12-28,Account,Resolved,2,High
+8054,1059,2023-09-22,Billing,Resolved,1,Low
+8055,1065,2023-12-23,Billing,Resolved,5,Low
+8056,1065,2023-10-31,Technical,Resolved,2,Low
+8057,1065,2023-11-10,Other,Resolved,3,Medium
+8058,1066,2022-09-04,Other,Resolved,1,Medium
+8059,1069,2023-09-04,Other,Unresolved,,Medium
+8060,1069,2023-11-17,Feature Request,Unresolved,,High
+8061,1069,2023-11-18,Other,Unresolved,,Low
+8062,1069,2023-11-08,Technical,Unresolved,,High
+8063,1070,2023-04-26,Billing,Resolved,1,High
+8064,1073,2023-09-05,Account,Resolved,4,Low
+8065,1073,2023-09-24,Other,Resolved,2,Low
+8066,1074,2023-10-26,Other,Resolved,3,Medium
+8067,1074,2023-11-04,Technical,Resolved,2,Low
+8068,1076,2023-08-27,Billing,Resolved,1,Low
+8069,1077,2022-10-26,Billing,Unresolved,,Medium
+8070,1077,2022-10-26,Billing,Resolved,2,Medium
+8071,1077,2022-09-28,Account,Unresolved,,Medium
+8072,1078,2023-05-24,Technical,Resolved,4,High
+8073,1078,2023-07-16,Billing,Resolved,2,Low
+8074,1079,2023-08-16,Other,Resolved,2,Low
+8075,1080,2023-03-02,Technical,Resolved,4,Medium
+8076,1080,2022-09-28,Technical,Unresolved,,Medium
+8077,1082,2023-07-19,Account,Resolved,1,Medium
+8078,1082,2023-05-15,Billing,Pending,,High
+8079,1083,2023-05-11,Billing,Resolved,1,Medium
+8080,1083,2023-01-03,Billing,Resolved,3,Medium
+8081,1084,2023-12-30,Account,Resolved,2,Low
+8082,1084,2023-12-19,Billing,Resolved,1,Low
+8083,1085,2023-11-18,Other,Pending,,Low
+8084,1087,2023-11-25,Billing,Pending,,Low
+8085,1087,2022-10-18,Technical,Resolved,2,Medium
+8086,1087,2022-10-19,Other,Resolved,2,Medium
+8087,1088,2023-09-05,Other,Resolved,2,Low
+8088,1091,2023-09-20,Technical,Resolved,3,Low
+8089,1091,2023-12-07,Billing,Resolved,1,High
+8090,1094,2022-08-22,Feature Request,Unresolved,,Low
+8091,1095,2023-08-19,Technical,Resolved,3,Low
+8092,1096,2023-12-23,Billing,Resolved,1,Low
+8093,1100,2023-11-03,Technical,Resolved,4,Low
+8094,1102,2023-12-08,Feature Request,Unresolved,,Low
+8095,1102,2023-12-15,Billing,Resolved,1,Low
+8096,1102,2023-12-07,Billing,Resolved,1,Medium
+8097,1103,2023-08-25,Billing,Resolved,1,High
+8098,1103,2023-05-16,Technical,Resolved,3,Low
+8099,1103,2023-03-20,Account,Resolved,3,Medium
+8100,1104,2022-08-08,Billing,Resolved,3,Medium
+8101,1104,2023-02-12,Account,Resolved,4,Medium
+8102,1104,2023-10-16,Billing,Resolved,2,Low
+8103,1106,2023-05-06,Billing,Resolved,3,Medium
+8104,1107,2023-08-13,Billing,Resolved,1,Medium
+8105,1107,2023-06-23,Account,Resolved,2,Medium
+8106,1109,2023-01-17,Billing,Resolved,1,Low
+8107,1109,2023-02-02,Feature Request,Unresolved,,Low
+8108,1110,2022-07-05,Feature Request,Unresolved,,Low
+8109,1114,2023-07-21,Billing,Resolved,1,Low
+8110,1116,2023-09-14,Technical,Resolved,4,Low
+8111,1117,2022-12-16,Account,Resolved,2,Low
+8112,1119,2023-12-23,Technical,Resolved,5,Low
+8113,1121,2023-12-25,Technical,Pending,,Low
+8114,1121,2022-09-06,Billing,Pending,,Low
+8115,1122,2023-08-19,Billing,Resolved,1,Low
+8116,1122,2023-08-31,Feature Request,Unresolved,,Medium
+8117,1122,2023-05-30,Technical,Resolved,3,High
+8118,1124,2023-11-11,Billing,Resolved,1,Low
+8119,1127,2022-03-30,Feature Request,Unresolved,,Low
+8120,1128,2023-09-06,Billing,Resolved,2,Medium
+8121,1128,2023-12-04,Technical,Resolved,3,Low
+8122,1128,2023-09-10,Billing,Resolved,3,Low
+8123,1129,2023-10-23,Billing,Pending,,Medium
+8124,1129,2023-05-15,Billing,Resolved,2,Low
+8125,1130,2023-11-22,Billing,Resolved,1,Medium
+8126,1131,2023-01-13,Billing,Resolved,1,Low
+8127,1132,2023-12-21,Technical,Resolved,4,Medium
+8128,1134,2023-07-30,Feature Request,Unresolved,,Medium
+8129,1134,2023-03-15,Technical,Resolved,4,Low
+8130,1136,2022-12-02,Feature Request,Unresolved,,Low
+8131,1136,2022-05-10,Feature Request,Unresolved,,Medium
+8132,1136,2022-12-20,Billing,Resolved,1,Medium
+8133,1137,2023-11-21,Billing,Resolved,3,Low
+8134,1137,2023-08-27,Other,Resolved,3,Low
+8135,1137,2023-01-15,Account,Resolved,4,Low
+8136,1139,2023-12-09,Feature Request,Unresolved,,High
+8137,1139,2023-12-01,Other,Resolved,2,Medium
+8138,1140,2023-10-09,Technical,Pending,,Low
+8139,1141,2023-03-19,Technical,Resolved,1,Medium
+8140,1143,2022-11-21,Technical,Resolved,4,Low
+8141,1143,2022-10-09,Billing,Resolved,1,Medium
+8142,1144,2023-10-28,Technical,Pending,,Medium
+8143,1144,2023-11-15,Billing,Pending,,Medium
+8144,1147,2023-08-27,Billing,Pending,,Medium
+8145,1149,2023-06-16,Billing,Resolved,1,Low
+8146,1149,2023-11-11,Billing,Resolved,1,High
+8147,1149,2023-12-09,Feature Request,Unresolved,,High
+8148,1150,2022-04-05,Billing,Pending,,Medium
+8149,1151,2023-02-28,Billing,Resolved,1,High
+8150,1153,2023-11-04,Feature Request,Unresolved,,Medium
+8151,1153,2023-09-29,Feature Request,Unresolved,,Medium
+8152,1154,2023-12-18,Feature Request,Unresolved,,Low
+8153,1154,2023-09-08,Billing,Resolved,1,High
+8154,1155,2023-09-26,Billing,Resolved,3,High
+8155,1155,2023-11-30,Feature Request,Unresolved,,Medium
+8156,1158,2023-04-29,Other,Resolved,1,Low
+8157,1158,2023-12-29,Feature Request,Unresolved,,High
+8158,1160,2023-12-30,Billing,Resolved,1,Low
+8159,1160,2023-09-29,Other,Resolved,2,Medium
+8160,1163,2023-09-14,Billing,Resolved,1,Low
+8161,1164,2023-07-09,Feature Request,Unresolved,,Low
+8162,1166,2022-08-18,Billing,Resolved,1,Low
+8163,1167,2023-12-06,Feature Request,Unresolved,,Low
+8164,1168,2023-11-12,Technical,Resolved,4,Medium
+8165,1169,2023-04-20,Billing,Resolved,2,High
+8166,1170,2022-06-01,Feature Request,Unresolved,,Low
+8167,1170,2023-11-19,Feature Request,Unresolved,,Medium
+8168,1172,2023-08-28,Billing,Unresolved,,High
+8169,1174,2023-02-27,Feature Request,Unresolved,,High
+8170,1174,2023-05-30,Billing,Resolved,3,Medium
+8171,1174,2022-12-26,Account,Resolved,3,Low
+8172,1175,2022-10-13,Other,Resolved,2,Low
+8173,1175,2022-05-26,Technical,Resolved,4,High
+8174,1175,2022-11-10,Technical,Resolved,3,Low
+8175,1178,2023-07-08,Billing,Pending,,Medium
+8176,1180,2023-08-18,Other,Pending,,Low
+8177,1181,2023-09-03,Billing,Resolved,3,High
+8178,1181,2023-09-03,Billing,Resolved,1,Low
+8179,1185,2023-07-13,Technical,Resolved,1,Low
+8180,1185,2023-10-10,Billing,Resolved,1,Low
+8181,1190,2023-04-01,Account,Resolved,3,Low
+8182,1192,2023-12-11,Billing,Resolved,2,High
+8183,1194,2023-01-30,Account,Pending,,Low
+8184,1196,2023-11-03,Account,Resolved,2,High
+8185,1196,2023-02-05,Technical,Resolved,4,Medium
+8186,1197,2023-07-27,Technical,Resolved,4,Low
+8187,1201,2022-05-04,Account,Resolved,3,Low
+8188,1201,2022-10-30,Feature Request,Unresolved,,Low
+8189,1201,2022-08-11,Technical,Resolved,3,Low
+8190,1202,2023-07-29,Feature Request,Unresolved,,Medium
+8191,1204,2023-07-21,Feature Request,Unresolved,,Low
+8192,1204,2023-12-04,Technical,Resolved,6,Low
+8193,1204,2023-07-28,Feature Request,Unresolved,,Low
+8194,1206,2023-04-14,Other,Pending,,Medium
+8195,1206,2023-11-13,Technical,Pending,,High
+8196,1207,2023-07-06,Feature Request,Unresolved,,Low
+8197,1207,2023-10-29,Technical,Resolved,5,Low
+8198,1207,2023-07-27,Technical,Unresolved,,Medium
+8199,1215,2023-10-23,Billing,Resolved,1,Low
+8200,1216,2023-08-19,Technical,Resolved,4,Medium
+8201,1217,2023-02-06,Technical,Resolved,4,Low
+8202,1217,2023-02-18,Technical,Resolved,2,High
+8203,1220,2022-12-31,Other,Resolved,1,Medium
+8204,1221,2023-08-10,Technical,Resolved,3,Low
+8205,1221,2023-03-20,Other,Resolved,2,High
+8206,1223,2023-03-12,Technical,Resolved,4,High
+8207,1228,2023-01-02,Feature Request,Unresolved,,High
+8208,1228,2023-03-13,Billing,Pending,,Medium
+8209,1228,2022-09-25,Billing,Resolved,2,High
+8210,1229,2023-04-23,Technical,Resolved,3,High
+8211,1229,2023-07-13,Feature Request,Unresolved,,Low
+8212,1229,2023-03-19,Other,Resolved,3,Medium
+8213,1230,2023-11-13,Feature Request,Unresolved,,Low
+8214,1230,2023-12-04,Billing,Pending,,Low
+8215,1230,2023-09-27,Billing,Resolved,2,Medium
+8216,1234,2023-03-24,Account,Resolved,2,High
+8217,1234,2023-07-14,Technical,Resolved,4,Low
+8218,1234,2023-08-24,Technical,Resolved,4,High
+8219,1235,2023-07-24,Billing,Resolved,2,Medium
+8220,1236,2023-09-26,Technical,Resolved,3,Low
+8221,1236,2023-10-27,Account,Resolved,1,Medium
+8222,1236,2023-11-26,Billing,Resolved,1,Low
+8223,1237,2023-06-17,Billing,Resolved,2,Medium
+8224,1238,2023-08-03,Technical,Resolved,1,Low
+8225,1239,2023-09-07,Billing,Resolved,1,Low
+8226,1242,2022-04-09,Billing,Resolved,1,High
+8227,1242,2022-07-22,Account,Resolved,1,Low
+8228,1243,2023-08-05,Technical,Resolved,4,High
+8229,1244,2023-07-25,Billing,Unresolved,,Low
+8230,1244,2023-07-20,Billing,Resolved,2,High
+8231,1244,2023-08-23,Billing,Resolved,2,High
+8232,1244,2023-08-09,Technical,Unresolved,,Medium
+8233,1245,2022-02-24,Account,Resolved,2,Low
+8234,1245,2023-10-27,Feature Request,Unresolved,,Medium
+8235,1247,2022-03-20,Billing,Resolved,1,Medium
+8236,1247,2022-09-26,Feature Request,Unresolved,,High
+8237,1248,2022-05-12,Feature Request,Unresolved,,Low
+8238,1253,2022-12-15,Billing,Resolved,2,Low
+8239,1253,2022-11-26,Billing,Resolved,1,High
+8240,1253,2023-06-05,Feature Request,Unresolved,,Medium
+8241,1254,2023-03-04,Billing,Resolved,1,High
+8242,1255,2022-11-25,Technical,Pending,,Low
+8243,1257,2023-09-01,Feature Request,Unresolved,,Medium
+8244,1258,2023-03-21,Billing,Resolved,1,Medium
+8245,1258,2023-03-18,Technical,Resolved,4,High
+8246,1258,2023-05-12,Account,Pending,,Low
+8247,1259,2023-10-01,Feature Request,Unresolved,,Low
+8248,1259,2023-10-26,Billing,Pending,,Medium
+8249,1262,2023-09-10,Feature Request,Unresolved,,Medium
+8250,1263,2023-04-16,Feature Request,Unresolved,,Low
+8251,1263,2023-05-28,Technical,Resolved,3,Medium
+8252,1263,2023-09-25,Technical,Resolved,3,Low
+8253,1264,2023-09-07,Account,Resolved,2,Low
+8254,1264,2023-06-20,Feature Request,Unresolved,,Low
+8255,1266,2023-07-12,Other,Resolved,3,Low
+8256,1267,2022-11-09,Billing,Resolved,2,Medium
+8257,1269,2023-07-16,Feature Request,Unresolved,,Medium
+8258,1269,2023-10-09,Account,Resolved,2,Medium
+8259,1273,2022-09-27,Billing,Resolved,1,Low
+8260,1273,2022-11-22,Technical,Resolved,4,Low
+8261,1274,2023-10-11,Technical,Resolved,4,Low
+8262,1276,2023-11-21,Billing,Resolved,2,Medium
+8263,1276,2023-09-27,Billing,Resolved,1,Low
+8264,1277,2023-05-07,Billing,Resolved,1,Medium
+8265,1280,2023-10-24,Feature Request,Unresolved,,Low
+8266,1281,2023-12-12,Billing,Resolved,1,High
+8267,1282,2023-09-25,Technical,Resolved,4,Low
+8268,1284,2023-10-30,Technical,Resolved,3,Low
+8269,1284,2023-10-27,Billing,Resolved,3,High
+8270,1284,2023-12-08,Technical,Resolved,5,High
+8271,1285,2023-04-25,Feature Request,Unresolved,,Medium
+8272,1286,2023-10-05,Other,Resolved,1,Low
+8273,1287,2023-05-31,Other,Resolved,1,High
+8274,1287,2023-12-20,Account,Resolved,2,High
+8275,1290,2023-07-27,Technical,Resolved,3,Medium
+8276,1292,2023-11-22,Account,Resolved,3,Medium
+8277,1293,2023-11-29,Feature Request,Unresolved,,High
+8278,1293,2023-11-17,Technical,Resolved,4,Medium
+8279,1293,2023-12-29,Billing,Resolved,1,Medium
+8280,1294,2023-10-16,Feature Request,Unresolved,,Medium
+8281,1295,2023-05-10,Billing,Resolved,1,Medium
+8282,1297,2023-04-27,Billing,Resolved,2,Medium
+8283,1297,2023-07-12,Billing,Resolved,2,Medium
+8284,1299,2023-01-05,Billing,Resolved,1,Medium
+8285,1301,2023-11-05,Billing,Resolved,1,Low
+8286,1301,2023-07-25,Technical,Resolved,4,Medium
+8287,1301,2023-05-23,Technical,Resolved,3,Low
+8288,1306,2023-11-22,Technical,Resolved,2,Low
+8289,1310,2023-12-04,Feature Request,Unresolved,,Medium
+8290,1310,2023-06-30,Other,Resolved,4,Medium
+8291,1311,2023-09-19,Feature Request,Unresolved,,Medium
+8292,1311,2023-10-20,Technical,Resolved,3,Medium
+8293,1313,2022-12-15,Feature Request,Unresolved,,High
+8294,1314,2023-04-19,Technical,Resolved,5,Medium
+8295,1314,2023-10-31,Billing,Resolved,2,Medium
+8296,1315,2023-08-01,Technical,Resolved,5,Low
+8297,1315,2023-08-16,Billing,Resolved,1,Low
+8298,1315,2023-02-20,Technical,Resolved,3,Medium
+8299,1318,2023-10-24,Billing,Resolved,2,Medium
+8300,1321,2023-01-12,Billing,Resolved,1,Low
+8301,1321,2023-07-03,Technical,Resolved,4,Medium
+8302,1323,2022-07-05,Feature Request,Unresolved,,Low
+8303,1324,2023-12-26,Account,Resolved,2,Medium
+8304,1324,2023-07-06,Feature Request,Unresolved,,Low
+8305,1324,2023-08-11,Technical,Resolved,2,High
+8306,1325,2023-04-02,Technical,Resolved,2,Medium
+8307,1326,2022-10-16,Other,Resolved,2,Low
+8308,1327,2023-08-08,Technical,Resolved,5,Low
+8309,1329,2023-12-17,Technical,Pending,,Low
+8310,1330,2023-09-18,Other,Resolved,1,Medium
+8311,1332,2023-07-25,Feature Request,Unresolved,,Low
+8312,1336,2023-11-09,Feature Request,Unresolved,,Low
+8313,1336,2023-03-21,Billing,Resolved,2,Low
+8314,1337,2023-11-26,Other,Resolved,3,Low
+8315,1340,2023-08-10,Billing,Resolved,1,High
+8316,1340,2023-02-26,Billing,Resolved,1,Low
+8317,1340,2023-05-05,Billing,Resolved,1,High
+8318,1341,2023-12-03,Billing,Resolved,3,Medium
+8319,1343,2022-10-14,Billing,Resolved,2,High
+8320,1344,2023-02-15,Billing,Resolved,1,Medium
+8321,1344,2023-08-18,Billing,Resolved,2,Medium
+8322,1344,2022-09-19,Technical,Resolved,3,Low
+8323,1345,2023-07-28,Feature Request,Unresolved,,Medium
+8324,1345,2023-05-07,Other,Resolved,2,High
+8325,1346,2022-10-04,Technical,Unresolved,,High
+8326,1346,2022-10-15,Feature Request,Unresolved,,High
+8327,1346,2022-08-30,Other,Resolved,1,Low
+8328,1346,2022-09-25,Billing,Unresolved,,Low
+8329,1347,2023-10-26,Technical,Resolved,4,Low
+8330,1348,2023-03-02,Billing,Resolved,1,Medium
+8331,1348,2023-01-29,Feature Request,Unresolved,,Medium
+8332,1348,2023-04-30,Other,Resolved,2,Low
+8333,1349,2022-08-25,Other,Pending,,Low
+8334,1349,2023-05-16,Technical,Resolved,3,Low
+8335,1350,2023-07-20,Technical,Resolved,4,Low
+8336,1350,2023-09-15,Technical,Resolved,1,High
+8337,1351,2022-12-06,Feature Request,Unresolved,,Medium
+8338,1352,2023-05-20,Account,Resolved,3,Low
+8339,1353,2023-12-14,Feature Request,Unresolved,,Low
+8340,1353,2023-10-27,Other,Resolved,2,Low
+8341,1353,2023-07-18,Technical,Resolved,2,Medium
+8342,1354,2023-07-15,Account,Resolved,2,Low
+8343,1356,2023-08-03,Technical,Resolved,4,Medium
+8344,1360,2023-12-27,Technical,Resolved,6,Medium
+8345,1360,2023-07-26,Feature Request,Unresolved,,Low
+8346,1363,2023-04-11,Billing,Resolved,1,Medium
+8347,1365,2023-09-10,Feature Request,Unresolved,,Medium
+8348,1367,2023-08-28,Technical,Resolved,5,Low
+8349,1370,2023-06-20,Technical,Resolved,4,Low
+8350,1374,2023-08-08,Technical,Resolved,4,Medium
+8351,1374,2023-03-17,Other,Resolved,1,Medium
+8352,1375,2023-01-07,Feature Request,Unresolved,,High
+8353,1375,2023-06-24,Billing,Resolved,1,Low
+8354,1376,2023-07-08,Billing,Resolved,2,Medium
+8355,1376,2022-07-18,Technical,Resolved,3,Medium
+8356,1377,2023-08-02,Billing,Resolved,2,Low
+8357,1377,2023-05-07,Account,Resolved,3,High
+8358,1378,2022-12-20,Billing,Resolved,1,High
+8359,1379,2023-06-08,Billing,Resolved,1,Low
+8360,1380,2023-10-24,Technical,Resolved,4,Low
+8361,1380,2023-12-03,Other,Resolved,3,Low
+8362,1380,2023-09-22,Technical,Resolved,2,Low
+8363,1381,2023-03-07,Other,Resolved,4,Medium
+8364,1381,2023-09-29,Account,Resolved,2,Medium
+8365,1382,2023-01-15,Technical,Resolved,4,Medium
+8366,1384,2023-03-25,Billing,Resolved,1,Medium
+8367,1385,2023-07-04,Technical,Resolved,3,Low
+8368,1385,2023-05-09,Billing,Resolved,2,Low
+8369,1389,2023-03-25,Other,Resolved,1,Low
+8370,1392,2023-03-27,Technical,Resolved,5,Medium
+8371,1395,2023-10-20,Technical,Resolved,3,Low
+8372,1395,2023-09-01,Feature Request,Unresolved,,Low
+8373,1396,2023-04-03,Technical,Resolved,5,Low
+8374,1396,2023-12-07,Feature Request,Unresolved,,Low
+8375,1396,2023-09-20,Billing,Resolved,1,High
+8376,1397,2023-09-17,Feature Request,Unresolved,,Low
+8377,1397,2023-10-08,Feature Request,Unresolved,,High
+8378,1399,2023-09-04,Billing,Resolved,1,Medium
+8379,1400,2022-10-25,Account,Resolved,1,Low
+8380,1401,2023-02-08,Billing,Resolved,1,Low
+8381,1402,2023-03-28,Billing,Resolved,1,Medium
+8382,1402,2023-07-20,Technical,Resolved,2,Low
+8383,1405,2023-09-12,Billing,Resolved,1,Medium
+8384,1406,2023-07-10,Feature Request,Unresolved,,High
+8385,1406,2022-12-22,Technical,Resolved,2,Medium
+8386,1408,2023-11-17,Billing,Pending,,Medium
+8387,1408,2023-12-24,Technical,Resolved,2,Low
+8388,1409,2022-04-20,Billing,Resolved,2,Medium
+8389,1412,2023-06-04,Technical,Resolved,3,Low
+8390,1413,2023-02-21,Billing,Resolved,2,Low
+8391,1414,2022-09-24,Feature Request,Unresolved,,Low
+8392,1417,2023-12-02,Feature Request,Unresolved,,Low
+8393,1418,2022-07-18,Feature Request,Unresolved,,Medium
+8394,1420,2023-01-15,Feature Request,Unresolved,,Low
+8395,1421,2023-07-07,Billing,Resolved,2,Low
+8396,1424,2023-09-13,Billing,Resolved,1,Low
+8397,1424,2023-09-22,Billing,Resolved,1,Low
+8398,1424,2023-11-29,Billing,Resolved,1,High
+8399,1425,2023-08-10,Billing,Resolved,2,Medium
+8400,1425,2023-07-03,Other,Resolved,2,High
+8401,1426,2023-09-25,Billing,Resolved,2,Medium
+8402,1427,2022-12-13,Technical,Resolved,2,Low
+8403,1427,2023-08-28,Billing,Resolved,1,High
+8404,1427,2023-03-22,Account,Pending,,High
+8405,1428,2022-08-29,Technical,Resolved,3,Low
+8406,1428,2023-01-31,Technical,Resolved,5,Medium
+8407,1430,2023-06-05,Account,Pending,,Low
+8408,1431,2023-03-19,Other,Resolved,2,High
+8409,1431,2022-11-04,Account,Resolved,3,Low
+8410,1432,2023-11-30,Account,Resolved,2,High
+8411,1432,2023-08-15,Billing,Resolved,2,Low
+8412,1432,2023-12-08,Billing,Resolved,2,Medium
+8413,1435,2023-04-21,Technical,Resolved,4,Low
+8414,1437,2023-06-27,Technical,Resolved,4,Medium
+8415,1438,2023-08-08,Feature Request,Unresolved,,Medium
+8416,1438,2023-09-17,Feature Request,Unresolved,,Medium
+8417,1439,2023-12-11,Billing,Resolved,2,Medium
+8418,1439,2023-10-13,Feature Request,Unresolved,,Medium
+8419,1443,2023-08-24,Account,Pending,,High
+8420,1445,2023-09-21,Feature Request,Unresolved,,Low
+8421,1445,2023-07-18,Billing,Resolved,2,Low
+8422,1449,2023-10-16,Billing,Resolved,1,Low
+8423,1449,2023-09-10,Billing,Resolved,1,Low
+8424,1452,2023-04-12,Billing,Resolved,1,High
+8425,1455,2023-11-06,Feature Request,Unresolved,,Medium
+8426,1458,2023-10-22,Technical,Pending,,Medium
+8427,1459,2023-10-04,Account,Pending,,Medium
+8428,1462,2022-07-16,Billing,Pending,,Low
+8429,1463,2023-06-23,Other,Resolved,3,Medium
+8430,1463,2023-05-03,Account,Resolved,4,Medium
+8431,1463,2023-05-16,Billing,Resolved,3,Medium
+8432,1464,2023-08-25,Other,Resolved,3,Low
+8433,1464,2023-08-19,Billing,Resolved,2,Low
+8434,1464,2023-02-27,Technical,Resolved,2,Medium
+8435,1465,2023-12-29,Account,Resolved,1,Low
+8436,1468,2023-12-25,Technical,Pending,,High
+8437,1468,2023-12-26,Billing,Resolved,1,Medium
+8438,1468,2023-09-22,Billing,Resolved,1,Low
+8439,1469,2023-10-22,Feature Request,Unresolved,,Medium
+8440,1472,2023-01-23,Feature Request,Unresolved,,High
+8441,1473,2023-10-23,Billing,Resolved,1,Medium
+8442,1475,2023-01-25,Account,Resolved,1,Low
+8443,1476,2022-12-10,Billing,Resolved,2,Low
+8444,1477,2023-12-16,Billing,Resolved,2,Low
+8445,1477,2023-10-01,Billing,Resolved,3,Medium
+8446,1479,2023-08-21,Technical,Resolved,4,High
+8447,1479,2023-05-05,Technical,Resolved,3,Low
+8448,1480,2023-10-22,Account,Resolved,2,Medium
+8449,1481,2023-05-03,Technical,Resolved,3,Medium
+8450,1485,2023-12-20,Billing,Pending,,Medium
+8451,1485,2023-12-08,Feature Request,Unresolved,,High
+8452,1485,2023-12-29,Billing,Resolved,2,Low
+8453,1486,2022-03-25,Account,Resolved,3,Medium
+8454,1486,2022-05-05,Billing,Resolved,2,Medium
+8455,1486,2022-05-12,Billing,Unresolved,,Low
+8456,1487,2022-09-09,Other,Resolved,5,High
+8457,1487,2022-08-06,Other,Resolved,3,High
+8458,1487,2023-09-20,Billing,Resolved,2,High
+8459,1489,2022-10-04,Billing,Resolved,2,High
+8460,1490,2023-11-25,Billing,Resolved,1,Low
+8461,1492,2022-06-29,Feature Request,Unresolved,,Medium
+8462,1492,2022-07-31,Billing,Pending,,Low
+8463,1495,2023-11-29,Account,Resolved,2,Medium
+8464,1495,2023-08-23,Other,Resolved,1,Low
+8465,1496,2023-04-18,Feature Request,Unresolved,,Low
+8466,1501,2022-05-21,Technical,Resolved,4,Low
+8467,1501,2022-09-15,Billing,Resolved,2,Low
+8468,1501,2023-01-15,Billing,Pending,,Low
+8469,1502,2023-08-08,Billing,Resolved,1,Medium
+8470,1508,2022-06-12,Technical,Resolved,2,Medium
+8471,1510,2023-09-23,Account,Resolved,1,Medium
+8472,1510,2023-10-13,Other,Resolved,3,Low
+8473,1512,2022-12-15,Technical,Unresolved,,Low
+8474,1512,2022-11-02,Technical,Resolved,4,Low
+8475,1513,2023-12-29,Account,Resolved,4,Low
+8476,1513,2023-11-03,Feature Request,Unresolved,,Low
+8477,1516,2022-02-03,Billing,Resolved,1,Low
+8478,1518,2023-01-31,Technical,Resolved,4,Low
+8479,1520,2023-10-07,Feature Request,Unresolved,,Medium
+8480,1522,2023-08-09,Other,Resolved,2,Medium
+8481,1524,2022-03-15,Technical,Resolved,5,Medium
+8482,1525,2023-01-07,Feature Request,Unresolved,,Medium
+8483,1527,2023-12-14,Billing,Resolved,1,Low
+8484,1527,2023-01-17,Billing,Resolved,1,Medium
+8485,1527,2022-11-08,Account,Resolved,1,Low
+8486,1528,2023-08-09,Other,Resolved,2,Low
+8487,1530,2023-02-03,Billing,Pending,,Low
+8488,1532,2023-07-11,Account,Resolved,2,High
+8489,1533,2022-10-28,Billing,Resolved,1,High
+8490,1533,2023-10-18,Billing,Resolved,2,Low
+8491,1535,2023-12-22,Billing,Pending,,Medium
+8492,1536,2022-11-14,Billing,Resolved,4,Medium
+8493,1537,2023-10-19,Billing,Resolved,1,Low
+8494,1538,2023-02-10,Other,Resolved,4,Medium
+8495,1539,2022-12-30,Technical,Resolved,4,Low
+8496,1539,2023-07-29,Billing,Resolved,1,Low
+8497,1542,2023-03-15,Billing,Resolved,1,Medium
+8498,1542,2023-10-13,Account,Resolved,1,High
+8499,1543,2023-06-07,Feature Request,Unresolved,,Low
+8500,1543,2023-01-15,Account,Resolved,3,Low
+8501,1546,2022-10-08,Account,Pending,,Low
+8502,1548,2023-03-06,Technical,Resolved,5,Medium
+8503,1549,2023-08-16,Account,Pending,,High
+8504,1550,2022-11-02,Technical,Resolved,4,Medium
+8505,1550,2022-11-02,Technical,Resolved,4,Medium
+8506,1550,2022-11-22,Billing,Resolved,3,Low
+8507,1551,2023-06-12,Billing,Resolved,3,Medium
+8508,1553,2023-10-23,Account,Resolved,1,Medium
+8509,1554,2022-09-16,Technical,Pending,,Medium
+8510,1554,2022-11-25,Billing,Resolved,2,Medium
+8511,1555,2023-11-12,Account,Resolved,2,Low
+8512,1555,2022-11-20,Billing,Resolved,1,Low
+8513,1557,2023-10-21,Billing,Resolved,3,Low
+8514,1557,2023-08-02,Other,Resolved,3,Low
+8515,1557,2023-11-07,Billing,Resolved,1,Low
+8516,1558,2022-09-20,Billing,Resolved,1,Medium
+8517,1560,2023-10-06,Account,Resolved,3,Low
+8518,1561,2023-09-04,Billing,Resolved,1,Low
+8519,1564,2022-05-15,Account,Resolved,4,Medium
+8520,1564,2023-11-24,Technical,Resolved,3,Medium
+8521,1564,2022-11-15,Technical,Resolved,3,Medium
+8522,1565,2023-10-24,Billing,Resolved,3,High
+8523,1566,2022-11-14,Feature Request,Unresolved,,Medium
+8524,1567,2023-04-25,Billing,Resolved,2,Low
+8525,1569,2023-04-07,Other,Resolved,3,Low
+8526,1569,2023-09-21,Account,Resolved,2,Low
+8527,1569,2023-09-20,Billing,Resolved,3,Low
+8528,1570,2023-09-01,Billing,Resolved,2,Medium
+8529,1570,2023-10-23,Technical,Resolved,4,Medium
+8530,1571,2022-07-09,Other,Resolved,3,Low
+8531,1571,2022-06-18,Technical,Resolved,3,High
+8532,1574,2022-12-30,Feature Request,Unresolved,,Low
+8533,1575,2023-08-16,Feature Request,Unresolved,,Medium
+8534,1578,2023-10-24,Other,Resolved,2,Low
+8535,1579,2022-12-13,Account,Resolved,2,Low
+8536,1580,2023-10-19,Billing,Resolved,1,High
+8537,1581,2023-10-01,Other,Resolved,1,Low
+8538,1583,2023-04-13,Feature Request,Unresolved,,Low
+8539,1584,2023-10-27,Feature Request,Unresolved,,Medium
+8540,1585,2023-09-18,Feature Request,Unresolved,,Medium
+8541,1585,2023-11-02,Technical,Resolved,3,High
+8542,1587,2022-09-21,Technical,Resolved,3,High
+8543,1587,2023-08-10,Account,Resolved,3,Low
+8544,1588,2023-10-18,Technical,Pending,,High
+8545,1591,2023-02-19,Billing,Pending,,Medium
+8546,1591,2023-08-12,Feature Request,Unresolved,,High
+8547,1591,2023-11-02,Technical,Pending,,Medium
+8548,1592,2023-01-17,Account,Pending,,Low
+8549,1593,2023-06-02,Billing,Resolved,1,High
+8550,1593,2023-04-10,Billing,Resolved,1,Medium
+8551,1594,2023-05-14,Technical,Resolved,4,Low
+8552,1595,2022-12-02,Billing,Resolved,2,Low
+8553,1595,2023-06-04,Billing,Resolved,1,Low
+8554,1595,2023-01-02,Account,Resolved,4,Medium
+8555,1596,2023-09-24,Account,Resolved,3,High
+8556,1596,2023-10-11,Other,Resolved,3,High
+8557,1596,2023-06-26,Feature Request,Unresolved,,Medium
+8558,1599,2023-04-22,Billing,Pending,,High
+8559,1603,2023-06-01,Billing,Resolved,1,Low
+8560,1603,2023-10-20,Feature Request,Unresolved,,High
+8561,1603,2023-09-03,Billing,Pending,,High
+8562,1604,2023-10-29,Technical,Resolved,5,Low
+8563,1605,2023-09-08,Technical,Resolved,3,Medium
+8564,1605,2023-05-24,Feature Request,Unresolved,,Medium
+8565,1608,2022-03-06,Billing,Resolved,1,High
+8566,1609,2023-04-16,Feature Request,Unresolved,,Medium
+8567,1609,2023-05-06,Feature Request,Unresolved,,Low
+8568,1609,2022-11-25,Account,Resolved,2,Medium
+8569,1610,2022-04-04,Billing,Unresolved,,Low
+8570,1610,2022-05-25,Billing,Resolved,2,Low
+8571,1610,2022-04-30,Billing,Resolved,1,High
+8572,1610,2022-06-12,Feature Request,Unresolved,,Low
+8573,1610,2022-05-09,Technical,Unresolved,,Low
+8574,1611,2023-12-28,Billing,Resolved,2,Medium
+8575,1611,2022-09-22,Billing,Resolved,3,Medium
+8576,1611,2023-07-31,Technical,Resolved,2,Medium
+8577,1612,2023-05-20,Feature Request,Unresolved,,Low
+8578,1613,2023-09-28,Account,Pending,,High
+8579,1613,2023-10-13,Billing,Resolved,1,Medium
+8580,1613,2023-12-21,Other,Resolved,3,Medium
+8581,1616,2023-07-22,Feature Request,Unresolved,,Low
+8582,1617,2023-09-17,Technical,Resolved,3,Low
+8583,1617,2023-07-04,Other,Resolved,3,Low
+8584,1618,2022-12-08,Feature Request,Unresolved,,Medium
+8585,1618,2022-10-04,Feature Request,Unresolved,,Low
+8586,1620,2023-12-09,Billing,Resolved,2,Low
+8587,1621,2023-12-28,Feature Request,Unresolved,,Medium
+8588,1621,2023-11-13,Account,Resolved,4,Low
+8589,1621,2023-06-28,Other,Resolved,3,Low
+8590,1622,2023-03-14,Billing,Resolved,1,Low
+8591,1622,2023-04-23,Technical,Resolved,4,Medium
+8592,1622,2023-11-20,Feature Request,Unresolved,,Medium
+8593,1623,2023-11-01,Technical,Resolved,3,Low
+8594,1623,2023-08-27,Technical,Resolved,2,Medium
+8595,1625,2023-12-29,Billing,Resolved,2,Low
+8596,1626,2023-11-02,Technical,Resolved,3,Low
+8597,1626,2023-07-20,Account,Resolved,2,Low
+8598,1627,2022-10-28,Feature Request,Unresolved,,Medium
+8599,1629,2023-02-15,Technical,Resolved,4,Medium
+8600,1629,2023-10-05,Technical,Pending,,High
+8601,1631,2023-10-12,Technical,Resolved,4,Low
+8602,1631,2023-11-11,Feature Request,Unresolved,,Low
+8603,1631,2023-12-21,Feature Request,Unresolved,,High
+8604,1632,2023-06-24,Account,Resolved,1,Medium
+8605,1633,2023-12-29,Technical,Resolved,4,High
+8606,1634,2023-11-24,Billing,Resolved,1,Low
+8607,1634,2022-11-24,Feature Request,Unresolved,,Medium
+8608,1634,2023-10-26,Feature Request,Unresolved,,Medium
+8609,1635,2023-08-12,Technical,Resolved,5,Medium
+8610,1637,2023-04-01,Technical,Resolved,3,Medium
+8611,1637,2023-10-25,Technical,Resolved,3,Low
+8612,1638,2023-11-13,Other,Resolved,4,Low
+8613,1641,2023-10-19,Billing,Resolved,1,Medium
+8614,1641,2022-11-18,Technical,Resolved,4,Medium
+8615,1641,2023-03-31,Account,Resolved,2,High
+8616,1643,2023-07-31,Technical,Resolved,5,Low
+8617,1645,2023-10-27,Technical,Resolved,4,Medium
+8618,1645,2023-10-30,Billing,Pending,,Low
+8619,1645,2023-11-24,Feature Request,Unresolved,,Low
+8620,1646,2023-08-27,Technical,Resolved,3,Medium
+8621,1646,2023-05-22,Technical,Unresolved,,Low
+8622,1647,2023-12-06,Technical,Resolved,4,High
+8623,1647,2022-10-14,Technical,Pending,,Low
+8624,1648,2023-04-13,Feature Request,Unresolved,,Medium
+8625,1649,2023-07-06,Billing,Pending,,Medium
+8626,1650,2023-10-28,Account,Resolved,4,Medium
+8627,1651,2023-09-29,Technical,Resolved,3,Medium
+8628,1651,2023-07-12,Feature Request,Unresolved,,Low
+8629,1652,2023-07-21,Technical,Resolved,5,Low
+8630,1652,2022-11-08,Technical,Resolved,4,Low
+8631,1653,2023-03-30,Technical,Resolved,4,Medium
+8632,1655,2022-06-22,Feature Request,Unresolved,,Low
+8633,1656,2022-06-22,Other,Resolved,2,Medium
+8634,1657,2023-11-18,Billing,Resolved,1,Low
+8635,1660,2023-12-15,Account,Resolved,3,Low
+8636,1660,2023-11-14,Billing,Resolved,2,Low
+8637,1660,2023-11-30,Feature Request,Unresolved,,Low
+8638,1661,2023-06-10,Account,Resolved,4,Medium
+8639,1661,2023-04-20,Other,Resolved,2,Medium
+8640,1663,2023-08-03,Technical,Resolved,4,Medium
+8641,1668,2023-05-16,Other,Resolved,1,Medium
+8642,1671,2023-10-18,Billing,Resolved,2,Low
+8643,1671,2023-07-29,Technical,Resolved,2,Medium
+8644,1673,2023-06-28,Technical,Resolved,4,High
+8645,1674,2023-11-06,Technical,Resolved,4,Low
+8646,1674,2023-01-16,Billing,Resolved,2,Medium
+8647,1674,2023-02-19,Billing,Resolved,1,Low
+8648,1675,2022-11-25,Billing,Resolved,2,Medium
+8649,1675,2022-08-15,Technical,Resolved,3,Low
+8650,1677,2023-02-18,Technical,Resolved,4,High
+8651,1678,2022-12-10,Technical,Resolved,4,Low
+8652,1680,2022-06-05,Other,Resolved,5,Medium
+8653,1680,2022-10-11,Billing,Resolved,3,High
+8654,1682,2023-11-24,Other,Resolved,2,High
+8655,1682,2023-07-13,Billing,Resolved,1,Low
+8656,1682,2022-12-20,Billing,Pending,,High
+8657,1685,2022-10-23,Account,Resolved,3,High
+8658,1686,2023-12-10,Feature Request,Unresolved,,Low
+8659,1686,2022-12-04,Technical,Resolved,3,Low
+8660,1686,2023-07-10,Other,Resolved,4,Low
+8661,1687,2022-12-15,Billing,Pending,,Medium
+8662,1688,2023-01-09,Account,Pending,,Medium
+8663,1691,2023-06-05,Feature Request,Unresolved,,High
+8664,1693,2023-11-27,Technical,Resolved,2,High
+8665,1696,2023-09-07,Other,Resolved,3,Medium
+8666,1696,2023-03-20,Billing,Resolved,1,Medium
+8667,1696,2023-04-12,Billing,Resolved,2,Low
+8668,1697,2023-03-17,Technical,Resolved,3,High
+8669,1698,2023-08-18,Technical,Resolved,3,Low
+8670,1698,2023-09-01,Billing,Resolved,2,Medium
+8671,1700,2023-07-31,Billing,Resolved,2,Low
+8672,1702,2022-08-16,Technical,Resolved,2,Low
+8673,1702,2022-08-20,Billing,Pending,,Medium
+8674,1702,2023-05-06,Other,Resolved,4,Low
+8675,1704,2023-09-20,Technical,Resolved,4,Medium
+8676,1705,2022-07-01,Billing,Resolved,2,Medium
+8677,1708,2023-10-12,Billing,Pending,,Low
+8678,1711,2023-03-07,Technical,Resolved,3,Low
+8679,1712,2023-10-21,Billing,Resolved,2,Low
+8680,1714,2023-12-07,Technical,Resolved,4,Low
+8681,1714,2023-12-17,Technical,Pending,,Low
+8682,1716,2023-04-26,Technical,Resolved,4,High
+8683,1717,2023-06-26,Other,Resolved,2,Medium
+8684,1718,2023-09-27,Other,Pending,,Medium
+8685,1719,2022-05-08,Feature Request,Unresolved,,Low
+8686,1721,2023-11-06,Account,Pending,,Low
+8687,1724,2023-07-13,Feature Request,Unresolved,,Medium
+8688,1725,2023-06-26,Other,Resolved,3,Low
+8689,1728,2022-09-18,Technical,Resolved,3,Medium
+8690,1728,2023-11-18,Feature Request,Unresolved,,Medium
+8691,1731,2022-12-06,Technical,Resolved,5,Low
+8692,1732,2022-06-21,Account,Resolved,1,Medium
+8693,1736,2023-10-18,Feature Request,Unresolved,,Medium
+8694,1737,2023-08-07,Feature Request,Unresolved,,High
+8695,1739,2023-09-13,Feature Request,Unresolved,,Low
+8696,1740,2023-05-04,Account,Resolved,3,High
+8697,1740,2023-04-07,Technical,Unresolved,,High
+8698,1740,2023-04-29,Billing,Resolved,2,High
+8699,1740,2023-04-01,Billing,Unresolved,,High
+8700,1740,2023-03-16,Technical,Resolved,4,Low
+8701,1746,2023-11-30,Technical,Resolved,5,Low
+8702,1749,2023-04-22,Technical,Resolved,2,High
+8703,1750,2023-10-15,Billing,Pending,,Low
+8704,1750,2023-08-08,Billing,Resolved,1,Medium
+8705,1756,2023-08-01,Technical,Pending,,Medium
+8706,1756,2023-08-20,Technical,Pending,,Medium
+8707,1758,2023-05-13,Billing,Unresolved,,Medium
+8708,1758,2023-08-26,Technical,Resolved,3,Low
+8709,1758,2023-06-14,Billing,Resolved,1,Low
+8710,1759,2023-11-16,Technical,Resolved,5,High
+8711,1759,2023-09-02,Billing,Resolved,2,Low
+8712,1759,2023-07-26,Technical,Resolved,2,Low
+8713,1760,2022-05-09,Technical,Resolved,5,Low
+8714,1762,2023-11-18,Account,Resolved,3,Low
+8715,1763,2023-09-22,Technical,Resolved,4,Medium
+8716,1765,2022-09-20,Account,Pending,,Medium
+8717,1765,2022-06-14,Technical,Resolved,3,Low
+8718,1765,2022-09-27,Billing,Resolved,1,Medium
+8719,1766,2023-10-21,Billing,Resolved,2,Low
+8720,1768,2023-08-15,Technical,Resolved,3,Medium
+8721,1768,2023-12-06,Billing,Resolved,2,Low
+8722,1770,2023-08-26,Billing,Pending,,Low
+8723,1770,2023-03-16,Technical,Resolved,3,Low
+8724,1770,2023-04-22,Billing,Resolved,2,Low
+8725,1772,2022-07-16,Technical,Resolved,3,High
+8726,1773,2023-01-21,Feature Request,Unresolved,,Low
+8727,1773,2023-12-02,Technical,Resolved,4,Medium
+8728,1773,2023-09-30,Other,Resolved,2,Low
+8729,1774,2023-09-06,Other,Resolved,2,High
+8730,1775,2023-08-04,Technical,Resolved,4,Medium
+8731,1775,2023-07-19,Billing,Unresolved,,Low
+8732,1775,2023-08-30,Billing,Resolved,1,Low
+8733,1776,2023-10-13,Billing,Pending,,Low
+8734,1776,2023-06-16,Technical,Pending,,Low
+8735,1777,2023-11-09,Other,Resolved,2,High
+8736,1777,2023-10-16,Feature Request,Unresolved,,Low
+8737,1779,2023-08-11,Feature Request,Unresolved,,High
+8738,1780,2022-12-27,Billing,Unresolved,,High
+8739,1780,2022-12-17,Account,Resolved,3,Medium
+8740,1780,2022-12-22,Account,Pending,,Low
+8741,1782,2023-05-29,Technical,Resolved,5,Medium
+8742,1783,2023-09-05,Technical,Resolved,4,Medium
+8743,1785,2023-07-03,Technical,Resolved,3,High
+8744,1786,2023-05-06,Billing,Resolved,1,Low
+8745,1786,2023-05-18,Account,Resolved,5,Medium
+8746,1786,2023-08-16,Feature Request,Unresolved,,Low
+8747,1788,2023-07-15,Technical,Pending,,Medium
+8748,1789,2023-10-14,Feature Request,Unresolved,,Low
+8749,1790,2023-11-09,Other,Resolved,3,Low
+8750,1790,2023-04-11,Technical,Resolved,3,Medium
+8751,1792,2023-03-01,Other,Resolved,1,High
+8752,1792,2022-11-12,Other,Resolved,3,Medium
+8753,1793,2023-04-25,Technical,Resolved,3,High
+8754,1793,2023-11-25,Feature Request,Unresolved,,Low
+8755,1793,2023-02-15,Billing,Resolved,1,Low
+8756,1794,2023-02-21,Billing,Resolved,1,High
+8757,1794,2023-07-14,Technical,Resolved,5,Medium
+8758,1795,2023-03-06,Technical,Resolved,4,Low
+8759,1795,2023-12-20,Technical,Resolved,4,High
+8760,1797,2023-09-03,Other,Resolved,3,Low
+8761,1798,2023-07-21,Billing,Resolved,1,Medium
+8762,1799,2023-07-01,Feature Request,Unresolved,,Low
+8763,1799,2022-07-17,Billing,Resolved,1,Medium
+8764,1799,2022-11-12,Billing,Resolved,1,High
+8765,1801,2023-10-29,Technical,Pending,,Low
+8766,1801,2022-12-18,Account,Resolved,2,High
+8767,1802,2023-05-16,Account,Resolved,2,Medium
+8768,1802,2023-07-23,Billing,Resolved,2,Medium
+8769,1802,2023-09-25,Feature Request,Unresolved,,High
+8770,1803,2023-12-25,Technical,Resolved,3,High
+8771,1804,2023-05-23,Technical,Resolved,5,Low
+8772,1805,2023-11-05,Feature Request,Unresolved,,Low
+8773,1805,2023-03-21,Billing,Resolved,2,High
+8774,1808,2023-11-03,Billing,Resolved,2,Low
+8775,1808,2022-12-07,Account,Resolved,2,Medium
+8776,1810,2023-08-25,Billing,Resolved,2,Low
+8777,1810,2023-03-07,Billing,Resolved,1,Low
+8778,1811,2023-08-17,Feature Request,Unresolved,,Low
+8779,1812,2022-06-23,Technical,Resolved,5,Medium
+8780,1812,2022-04-04,Feature Request,Unresolved,,Low
+8781,1814,2023-05-19,Account,Pending,,Medium
+8782,1816,2022-02-17,Technical,Pending,,High
+8783,1816,2023-09-14,Billing,Resolved,1,Low
+8784,1817,2023-12-05,Billing,Resolved,1,Low
+8785,1818,2023-10-26,Billing,Resolved,1,Medium
+8786,1821,2023-07-12,Account,Resolved,4,Low
+8787,1821,2023-10-14,Technical,Resolved,4,High
+8788,1822,2022-12-17,Billing,Resolved,1,High
+8789,1822,2023-10-29,Other,Resolved,2,Medium
+8790,1822,2023-06-27,Feature Request,Unresolved,,Low
+8791,1826,2023-09-24,Billing,Unresolved,,Low
+8792,1826,2023-08-25,Technical,Resolved,3,Low
+8793,1826,2023-12-17,Account,Resolved,3,Low
+8794,1827,2023-04-06,Billing,Resolved,1,Low
+8795,1828,2023-04-11,Billing,Pending,,High
+8796,1829,2022-07-05,Billing,Resolved,1,High
+8797,1829,2022-06-30,Technical,Resolved,3,Medium
+8798,1831,2023-09-16,Billing,Resolved,1,Low
+8799,1831,2023-11-15,Feature Request,Unresolved,,High
+8800,1832,2023-04-08,Technical,Resolved,6,High
+8801,1833,2023-10-01,Other,Resolved,2,Low
+8802,1833,2023-10-09,Feature Request,Unresolved,,Low
+8803,1836,2023-12-14,Technical,Resolved,4,Low
+8804,1837,2023-03-28,Account,Resolved,4,Low
+8805,1837,2023-01-09,Billing,Resolved,1,Medium
+8806,1838,2023-07-15,Account,Resolved,3,Medium
+8807,1838,2023-07-03,Technical,Resolved,5,Low
+8808,1841,2023-10-06,Technical,Resolved,2,Low
+8809,1842,2023-06-21,Billing,Resolved,1,Low
+8810,1843,2023-12-12,Technical,Resolved,4,Medium
+8811,1844,2023-04-10,Feature Request,Unresolved,,Medium
+8812,1845,2023-12-18,Feature Request,Unresolved,,Low
+8813,1847,2022-09-23,Feature Request,Unresolved,,High
+8814,1848,2023-07-15,Billing,Resolved,1,Medium
+8815,1849,2023-11-11,Account,Resolved,3,Low
+8816,1849,2023-12-11,Billing,Resolved,2,Low
+8817,1852,2023-08-30,Feature Request,Unresolved,,Low
+8818,1855,2023-10-31,Billing,Resolved,1,Low
+8819,1857,2023-08-25,Other,Resolved,2,Medium
+8820,1858,2023-09-17,Technical,Pending,,Low
+8821,1858,2023-09-14,Feature Request,Unresolved,,High
+8822,1858,2023-12-12,Billing,Resolved,1,Low
+8823,1859,2023-12-17,Feature Request,Unresolved,,Medium
+8824,1859,2023-10-12,Billing,Resolved,1,Low
+8825,1859,2023-12-24,Technical,Resolved,2,Medium
+8826,1863,2023-11-06,Technical,Resolved,4,Medium
+8827,1863,2023-12-10,Billing,Resolved,2,Medium
+8828,1866,2023-07-14,Account,Resolved,2,High
+8829,1867,2023-01-15,Technical,Resolved,3,Medium
+8830,1868,2023-10-08,Technical,Resolved,3,High
+8831,1868,2023-12-12,Feature Request,Unresolved,,Low
+8832,1869,2023-11-09,Account,Resolved,2,High
+8833,1870,2023-01-20,Other,Resolved,3,Low
+8834,1870,2023-04-10,Billing,Resolved,2,Medium
+8835,1870,2023-06-29,Account,Resolved,2,Medium
+8836,1871,2023-09-09,Feature Request,Unresolved,,Low
+8837,1875,2023-08-02,Feature Request,Unresolved,,Medium
+8838,1876,2023-11-11,Feature Request,Unresolved,,Medium
+8839,1876,2023-10-12,Billing,Resolved,2,Low
+8840,1877,2023-12-26,Feature Request,Unresolved,,Low
+8841,1877,2023-06-10,Feature Request,Unresolved,,Low
+8842,1881,2023-02-04,Feature Request,Unresolved,,Medium
+8843,1881,2023-08-30,Other,Resolved,3,Medium
+8844,1883,2023-06-14,Feature Request,Unresolved,,Low
+8845,1883,2023-10-25,Feature Request,Unresolved,,Medium
+8846,1884,2023-03-24,Billing,Resolved,1,Low
+8847,1886,2023-09-16,Feature Request,Unresolved,,Low
+8848,1888,2022-11-24,Feature Request,Unresolved,,Medium
+8849,1888,2023-05-02,Technical,Resolved,3,Medium
+8850,1891,2023-02-22,Technical,Resolved,5,Low
+8851,1893,2023-11-22,Technical,Resolved,3,High
+8852,1893,2023-12-07,Technical,Resolved,3,Low
+8853,1894,2023-12-30,Other,Resolved,3,Medium
+8854,1895,2023-04-29,Billing,Resolved,2,Low
+8855,1897,2023-08-11,Feature Request,Unresolved,,High
+8856,1897,2023-11-17,Feature Request,Unresolved,,Medium
+8857,1897,2023-08-15,Feature Request,Unresolved,,Low
+8858,1898,2023-05-09,Feature Request,Unresolved,,Low
+8859,1899,2022-05-14,Technical,Resolved,4,Medium
+8860,1899,2022-07-30,Account,Unresolved,,High
+8861,1899,2022-08-25,Technical,Unresolved,,Low
+8862,1901,2023-05-09,Technical,Resolved,5,Low
+8863,1903,2023-12-02,Billing,Resolved,2,High
+8864,1904,2023-04-12,Account,Resolved,3,High
+8865,1907,2023-05-23,Technical,Resolved,3,Medium
+8866,1907,2023-07-01,Technical,Resolved,2,Low
+8867,1909,2023-11-07,Account,Unresolved,,Low
+8868,1909,2023-09-02,Technical,Unresolved,,High
+8869,1910,2022-03-20,Billing,Resolved,1,High
+8870,1911,2023-04-13,Billing,Resolved,1,Medium
+8871,1913,2023-04-14,Technical,Resolved,4,Low
+8872,1913,2023-06-06,Feature Request,Unresolved,,Medium
+8873,1914,2022-05-27,Account,Resolved,2,Low
+8874,1916,2023-06-20,Technical,Resolved,3,Medium
+8875,1917,2023-10-10,Technical,Resolved,3,Medium
+8876,1918,2023-06-01,Other,Pending,,Low
+8877,1920,2023-04-17,Account,Resolved,1,Low
+8878,1920,2023-09-12,Billing,Resolved,2,High
+8879,1921,2022-07-14,Billing,Resolved,1,Low
+8880,1921,2023-10-02,Other,Resolved,3,Low
+8881,1921,2023-02-10,Feature Request,Unresolved,,Low
+8882,1926,2023-09-17,Technical,Resolved,3,Low
+8883,1928,2023-03-16,Feature Request,Unresolved,,Low
+8884,1928,2023-09-29,Feature Request,Unresolved,,Medium
+8885,1929,2022-05-07,Account,Pending,,High
+8886,1929,2022-04-25,Technical,Resolved,4,Low
+8887,1930,2023-11-04,Billing,Resolved,1,Low
+8888,1930,2023-11-06,Billing,Resolved,1,Medium
+8889,1930,2023-11-09,Feature Request,Unresolved,,Medium
+8890,1932,2022-06-10,Other,Resolved,2,Medium
+8891,1932,2022-07-15,Technical,Resolved,5,High
+8892,1935,2023-02-24,Billing,Resolved,2,High
+8893,1937,2023-09-13,Billing,Resolved,1,Medium
+8894,1937,2023-06-06,Technical,Unresolved,,High
+8895,1937,2023-06-13,Technical,Resolved,3,Medium
+8896,1938,2023-07-05,Feature Request,Unresolved,,Medium
+8897,1938,2023-10-30,Feature Request,Unresolved,,High
+8898,1939,2023-08-31,Other,Pending,,Low
+8899,1940,2023-11-28,Account,Resolved,2,Low
+8900,1945,2023-08-05,Feature Request,Unresolved,,Medium
+8901,1949,2023-09-15,Technical,Resolved,3,Low
+8902,1951,2023-09-08,Other,Resolved,2,Low
+8903,1952,2023-04-25,Technical,Resolved,2,Low
+8904,1952,2023-08-03,Feature Request,Unresolved,,Low
+8905,1954,2022-12-03,Billing,Resolved,1,Medium
+8906,1954,2023-06-19,Technical,Pending,,Low
+8907,1957,2023-01-28,Other,Unresolved,,High
+8908,1957,2022-11-08,Technical,Resolved,5,Low
+8909,1957,2022-11-28,Billing,Unresolved,,Low
+8910,1958,2023-09-12,Billing,Resolved,3,Low
+8911,1958,2023-06-28,Technical,Resolved,5,Medium
+8912,1960,2023-12-04,Billing,Resolved,3,Low
+8913,1961,2023-10-02,Technical,Resolved,4,Medium
+8914,1961,2023-02-06,Account,Resolved,4,Low
+8915,1962,2022-11-14,Technical,Resolved,4,Low
+8916,1963,2022-12-28,Billing,Resolved,1,Low
+8917,1964,2023-04-27,Technical,Resolved,4,Low
+8918,1966,2023-07-06,Other,Resolved,3,Medium
+8919,1967,2023-08-21,Account,Resolved,2,Medium
+8920,1968,2023-10-11,Technical,Resolved,3,Low
+8921,1968,2023-04-11,Other,Resolved,5,Medium
+8922,1969,2023-06-21,Billing,Resolved,1,Medium
+8923,1969,2023-10-18,Technical,Resolved,4,Medium
+8924,1972,2023-09-25,Technical,Resolved,3,High
+8925,1976,2023-09-21,Feature Request,Unresolved,,Low
+8926,1976,2023-05-12,Feature Request,Unresolved,,Medium
+8927,1978,2023-09-23,Billing,Resolved,1,Low
+8928,1980,2023-12-26,Feature Request,Unresolved,,Medium
+8929,1985,2023-12-15,Technical,Pending,,Low
+8930,1985,2023-09-22,Technical,Resolved,4,High
+8931,1986,2023-11-09,Feature Request,Unresolved,,Low
+8932,1986,2023-01-22,Other,Resolved,2,Medium
+8933,1987,2023-06-14,Billing,Resolved,2,Low
+8934,1988,2023-10-11,Technical,Resolved,3,Medium
+8935,1990,2023-12-08,Billing,Resolved,3,Low
+8936,1990,2023-04-18,Technical,Resolved,3,Low
+8937,1992,2022-08-20,Technical,Resolved,4,Medium
+8938,1994,2023-11-28,Other,Resolved,2,Medium
+8939,1995,2023-10-27,Billing,Resolved,3,Medium
+8940,1995,2022-08-08,Billing,Resolved,1,High
+8941,1995,2023-12-14,Feature Request,Unresolved,,High
+8942,1997,2022-10-13,Billing,Unresolved,,High
+8943,1997,2022-07-23,Account,Resolved,1,Low
+8944,1997,2022-12-26,Billing,Resolved,2,Medium
+8945,1997,2022-07-03,Feature Request,Unresolved,,Low
+8946,1999,2023-10-24,Account,Pending,,Medium
+8947,2000,2023-11-18,Technical,Resolved,4,Medium

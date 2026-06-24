@@ -1,0 +1,1001 @@
+customer_id,customer_name,email,age,gender,city,signup_date,plan_type,acquisition_channel
+1001,Sarah Wilson,sarah.wilson@yahoo.com,29,Female,Manchester,2023-07-13,Basic,Paid
+1002,Matthew Davis,matthew.davis@protonmail.com,36,Male,Toronto,2023-07-13,Basic,Paid
+1003,James Garcia,james.garcia@icloud.com,33,Male,Austin,2022-08-09,Premium,Organic
+1004,Chris Thomas,chris.thomas@outlook.com,36,Male,Amsterdam,2023-04-16,Standard,Social
+1005,Lars Anderson,lars.anderson@icloud.com,37,Male,Sydney,2023-08-15,Basic,Organic
+1006,Charlotte Williams,charlotte.williams@yahoo.com,44,Female,San Francisco,2023-04-10,Standard,Organic
+1007,Matthew Wright,matthew.wright@outlook.com,39,Male,London,2022-03-15,Standard,Organic
+1008,Olivia Clark,olivia.clark@hotmail.com,30,Female,Melbourne,2023-07-25,Basic,Organic
+1009,Emily Davis,emily.davis@gmail.com,42,Female,San Francisco,2022-03-09,Basic,Social
+1010,Amelia Miller,amelia.miller@icloud.com,34,Female,Sydney,2023-04-15,Basic,Organic
+1011,Elin Wilson,elin.wilson@icloud.com,36,Female,Sydney,2023-02-13,Basic,Social
+1012,Lucas Williams,lucas.williams@gmail.com,44,Male,Los Angeles,2022-06-13,Standard,Paid
+1013,Ethan Young,ethan.young@hotmail.com,35,Male,Zurich,2022-01-12,Standard,Organic
+1014,Isabella King,isabella.king@outlook.com,27,Female,San Francisco,2023-04-10,Basic,Referral
+1015,Ingrid Garcia,ingrid.garcia@protonmail.com,46,Female,Sydney,2022-11-02,Premium,Paid
+1016,Noah Garcia,noah.garcia@protonmail.com,48,Male,Melbourne,2022-01-01,Standard,Paid
+1017,Noah Anderson,noah.anderson@yahoo.com,25,Male,Sydney,2022-03-22,Basic,Paid
+1018,Lars Jones,lars.jones@yahoo.com,38,Male,Melbourne,2022-06-19,Basic,Referral
+1019,Matthew Hall,matthew.hall@icloud.com,39,Male,Manchester,2023-02-13,Premium,Paid
+1020,Henrik Clark,henrik.clark@gmail.com,30,Male,New York,2022-01-22,Standard,Organic
+1021,David King,david.king@gmail.com,29,Male,Sydney,2022-12-05,Basic,Organic
+1022,Emma Hall,emma.hall@yahoo.com,39,Female,Sydney,2023-08-14,Standard,Referral
+1023,Emma Brown,emma.brown@gmail.com,38,Female,Seattle,2023-02-25,Standard,Referral
+1024,Ashley Johnson,ashley.johnson@hotmail.com,40,Female,Amsterdam,2022-04-22,Basic,Organic
+1025,Jack Garcia,jack.garcia@outlook.com,33,Male,Sydney,2022-03-19,Basic,Referral
+1026,Emily King,emily.king@protonmail.com,43,Female,Stockholm,2022-08-31,Basic,Paid
+1027,Ethan Johnson,ethan.johnson@yahoo.com,32,Male,Zurich,2022-09-29,Premium,Referral
+1028,Lars Wright,lars.wright@icloud.com,34,Male,Chicago,2022-08-11,Premium,Paid
+1029,Amelia Johnson,amelia.johnson@gmail.com,36,Female,Denver,2023-06-28,Basic,Social
+1030,Daniel Williams,daniel.williams@protonmail.com,26,Male,Sydney,2023-02-18,Basic,Referral
+1031,Connor Johnson,connor.johnson@protonmail.com,26,Male,London,2023-08-02,Standard,Social
+1032,Liam Davis,liam.davis@outlook.com,32,Male,London,2022-11-04,Standard,Social
+1033,Sarah Clark,sarah.clark@protonmail.com,53,Female,Singapore,2022-03-17,Standard,Paid
+1034,Noah Williams,noah.williams@yahoo.com,32,Male,Los Angeles,2023-07-11,Standard,Paid
+1035,Chloe Smith,chloe.smith@icloud.com,42,Other,Austin,2022-04-17,Premium,Organic
+1036,Chris Hall,chris.hall@yahoo.com,30,Male,Vancouver,2022-12-18,Basic,Paid
+1037,Lucas Wilson,lucas.wilson@gmail.com,26,Male,San Francisco,2022-10-11,Basic,Organic
+1038,Joshua Garcia,joshua.garcia@icloud.com,33,Male,London,2023-07-29,Basic,Organic
+1039,Megan Hall,megan.hall@gmail.com,43,Female,Toronto,2022-06-01,Basic,Organic
+1040,Michael Thomas,michael.thomas@yahoo.com,38,Male,London,2022-12-29,Standard,Referral
+1041,Connor Jones,connor.jones@yahoo.com,44,Male,Zurich,2022-07-01,Premium,Organic
+1042,Amelia Martin,amelia.martin@icloud.com,44,Female,Amsterdam,2022-10-01,Basic,Referral
+1043,Michael Lewis,michael.lewis@yahoo.com,29,Male,Melbourne,2022-12-25,Basic,Referral
+1044,James Wright,james.wright@yahoo.com,32,Male,Austin,2022-03-13,Premium,Organic
+1045,Chloe Wright,chloe.wright@protonmail.com,31,Female,New York,2022-09-25,Basic,Social
+1046,Chris Young,chris.young@hotmail.com,31,Male,Berlin,2023-03-23,Standard,Paid
+1047,Felix Miller,felix.miller@outlook.com,25,Male,San Francisco,2023-06-17,Premium,Paid
+1048,Emma Thomas,emma.thomas@hotmail.com,26,Female,London,2022-12-05,Standard,Paid
+1049,Tyler Walker,tyler.walker@outlook.com,38,Male,Seattle,2022-10-30,Standard,Organic
+1050,Chloe Wright,chloe.wright@icloud.com,46,Female,Vancouver,2022-11-05,Basic,Referral
+1051,Matthew Martin,matthew.martin@protonmail.com,36,Male,Seattle,2023-03-29,Basic,Organic
+1052,Daniel Wright,daniel.wright@gmail.com,30,Male,London,2023-09-27,Basic,Referral
+1053,Charlotte Davis,charlotte.davis@yahoo.com,28,Female,New York,2023-05-02,Standard,Referral
+1054,Sebastian Allen,sebastian.allen@yahoo.com,39,Male,San Francisco,2023-02-14,Basic,Paid
+1055,Chris Martin,chris.martin@yahoo.com,28,Male,Stockholm,2023-06-15,Standard,Paid
+1056,Ashley Clark,ashley.clark@yahoo.com,42,Female,London,2023-07-27,Standard,Social
+1057,Zoe Walker,zoe.walker@hotmail.com,43,Female,Toronto,2022-06-12,Standard,Paid
+1058,Andrew King,andrew.king@outlook.com,41,Male,Denver,2022-09-02,Basic,Organic
+1059,Joshua Taylor,joshua.taylor@outlook.com,45,Male,New York,2022-06-04,Basic,Paid
+1060,Jessica Martin,jessica.martin@hotmail.com,31,Female,Boston,2022-03-05,Basic,Paid
+1061,Mia Smith,mia.smith@protonmail.com,32,Female,New York,2022-12-27,Basic,Organic
+1062,Hannah Hall,hannah.hall@icloud.com,40,Female,Amsterdam,2022-08-14,Standard,Organic
+1063,Ethan Taylor,ethan.taylor@icloud.com,38,Male,San Francisco,2022-06-19,Premium,Social
+1064,Hannah Smith,hannah.smith@hotmail.com,36,Other,London,2022-03-27,Standard,Organic
+1065,Michael Wilson,michael.wilson@hotmail.com,31,Male,Boston,2022-12-12,Standard,Organic
+1066,Hannah Wilson,hannah.wilson@gmail.com,34,Female,Berlin,2022-02-23,Premium,Organic
+1067,Emily Smith,emily.smith@yahoo.com,29,Female,New York,2022-06-06,Basic,Paid
+1068,Matthew Clark,matthew.clark@icloud.com,30,Male,Seattle,2023-09-13,Standard,Referral
+1069,Daniel Anderson,daniel.anderson@gmail.com,36,Male,Melbourne,2023-08-13,Standard,Social
+1070,Matthew Williams,matthew.williams@protonmail.com,39,Male,Vancouver,2022-04-15,Standard,Organic
+1071,Ashley Allen,ashley.allen@gmail.com,31,Female,San Francisco,2023-01-15,Basic,Paid
+1072,Jack Lewis,jack.lewis@gmail.com,33,Male,Seattle,2023-04-16,Standard,Paid
+1073,Isabella Young,isabella.young@protonmail.com,41,Female,Boston,2023-08-30,Basic,Referral
+1074,Jessica Wilson,jessica.wilson@hotmail.com,30,Female,Boston,2023-09-17,Standard,Organic
+1075,Liam Garcia,liam.garcia@hotmail.com,29,Male,Amsterdam,2022-12-15,Basic,Paid
+1076,Elin Smith,elin.smith@protonmail.com,48,Female,New York,2023-02-21,Standard,Referral
+1077,Freya Clark,freya.clark@gmail.com,26,Female,Chicago,2022-09-07,Basic,Paid
+1078,Henrik Thomas,henrik.thomas@hotmail.com,53,Male,Toronto,2022-12-27,Standard,Organic
+1079,Chris Miller,chris.miller@outlook.com,27,Male,Denver,2022-07-09,Basic,Referral
+1080,Felix Walker,felix.walker@protonmail.com,30,Male,Los Angeles,2022-07-18,Basic,Organic
+1081,Lars Jones,lars.jones@outlook.com,25,Male,New York,2022-10-27,Standard,Organic
+1082,Freya Brown,freya.brown@gmail.com,36,Female,Boston,2023-03-28,Basic,Social
+1083,Lucas Brown,lucas.brown@gmail.com,32,Male,New York,2022-02-24,Basic,Referral
+1084,Jessica Davis,jessica.davis@gmail.com,35,Female,San Francisco,2023-09-03,Standard,Organic
+1085,Lauren Clark,lauren.clark@outlook.com,44,Female,Singapore,2022-11-09,Standard,Organic
+1086,Matthew Miller,matthew.miller@icloud.com,29,Other,London,2022-06-10,Basic,Paid
+1087,Jack Clark,jack.clark@icloud.com,36,Male,Austin,2022-08-26,Basic,Organic
+1088,Jessica Wright,jessica.wright@yahoo.com,47,Female,Berlin,2023-08-27,Standard,Social
+1089,Lars Davis,lars.davis@icloud.com,28,Male,Austin,2022-05-26,Basic,Organic
+1090,Felix Anderson,felix.anderson@hotmail.com,27,Male,London,2023-02-17,Premium,Paid
+1091,David Young,david.young@gmail.com,45,Male,Manchester,2023-09-11,Basic,Organic
+1092,Freya Allen,freya.allen@gmail.com,54,Other,London,2022-10-03,Standard,Referral
+1093,Henrik King,henrik.king@hotmail.com,46,Male,Chicago,2023-08-23,Basic,Referral
+1094,Charlotte Thomas,charlotte.thomas@hotmail.com,31,Other,London,2022-06-14,Basic,Paid
+1095,Ethan Hall,ethan.hall@gmail.com,33,Male,Austin,2022-11-28,Basic,Referral
+1096,Sarah Wright,sarah.wright@protonmail.com,33,Female,New York,2023-06-15,Basic,Referral
+1097,Emily Miller,emily.miller@outlook.com,35,Female,Melbourne,2023-03-25,Premium,Paid
+1098,Sebastian Young,sebastian.young@yahoo.com,39,Male,Austin,2022-01-15,Standard,Organic
+1099,Andrew Clark,andrew.clark@gmail.com,37,Other,Los Angeles,2022-10-26,Standard,Organic
+1100,Freya Davis,freya.davis@hotmail.com,35,Female,San Francisco,2023-09-06,Standard,Referral
+1101,Isabella Martin,isabella.martin@outlook.com,47,Female,Denver,2022-01-03,Basic,Organic
+1102,Freya Jones,freya.jones@hotmail.com,35,Female,Seattle,2023-07-20,Standard,Organic
+1103,Emma Davis,emma.davis@protonmail.com,32,Female,Dublin,2023-02-25,Basic,Referral
+1104,Chloe Moore,chloe.moore@icloud.com,41,Female,London,2022-06-05,Standard,Organic
+1105,Mia Taylor,mia.taylor@gmail.com,44,Female,San Francisco,2023-06-23,Premium,Organic
+1106,Sebastian Jones,sebastian.jones@gmail.com,34,Male,Stockholm,2022-12-13,Standard,Organic
+1107,Liam Wright,liam.wright@protonmail.com,32,Male,Austin,2023-05-15,Premium,Organic
+1108,Sebastian Wright,sebastian.wright@outlook.com,53,Male,Berlin,2023-03-21,Premium,Referral
+1109,Ashley Clark,ashley.clark1@icloud.com,30,Female,New York,2022-11-29,Standard,Organic
+1110,Ryan Davis,ryan.davis@protonmail.com,32,Male,London,2022-07-04,Basic,Organic
+1111,Zoe Wright,zoe.wright@yahoo.com,34,Female,Toronto,2022-08-26,Standard,Organic
+1112,James Clark,james.clark@outlook.com,38,Male,Los Angeles,2023-03-29,Premium,Social
+1113,Jack Wilson,jack.wilson@hotmail.com,43,Male,Chicago,2023-01-29,Premium,Organic
+1114,Noah Allen,noah.allen@outlook.com,52,Male,Austin,2023-02-10,Basic,Paid
+1115,Emily Young,emily.young@icloud.com,34,Female,Sydney,2022-10-21,Standard,Organic
+1116,Sophia King,sophia.king@yahoo.com,37,Female,London,2022-05-21,Standard,Social
+1117,Charlotte Clark,charlotte.clark@gmail.com,36,Female,Manchester,2022-04-03,Premium,Organic
+1118,Matthew Jones,matthew.jones@protonmail.com,44,Male,Seattle,2023-05-29,Premium,Referral
+1119,Lucas Anderson,lucas.anderson@icloud.com,44,Male,Amsterdam,2023-04-25,Premium,Organic
+1120,Megan Hall,megan.hall@outlook.com,26,Other,San Francisco,2022-09-28,Standard,Paid
+1121,Isabella Allen,isabella.allen@hotmail.com,42,Female,Melbourne,2022-04-21,Standard,Paid
+1122,Elin Taylor,elin.taylor@protonmail.com,29,Female,New York,2023-04-21,Premium,Organic
+1123,Ryan Johnson,ryan.johnson@gmail.com,31,Male,Boston,2022-04-10,Basic,Paid
+1124,Noah Wright,noah.wright@icloud.com,39,Male,Toronto,2023-08-25,Standard,Organic
+1125,Chris Lewis,chris.lewis@protonmail.com,32,Male,Stockholm,2022-02-03,Standard,Organic
+1126,Andrew Thomas,andrew.thomas@gmail.com,51,Male,Seattle,2023-01-03,Basic,Organic
+1127,Isabella Williams,isabella.williams@icloud.com,29,Other,London,2022-01-22,Basic,Organic
+1128,Freya Miller,freya.miller@gmail.com,43,Other,Toronto,2023-08-24,Basic,Referral
+1129,Ryan Young,ryan.young@gmail.com,30,Male,Zurich,2022-05-14,Standard,Referral
+1130,James Jones,james.jones@gmail.com,31,Male,Berlin,2023-08-26,Basic,Organic
+1131,Jack Walker,jack.walker@gmail.com,40,Male,Boston,2023-01-06,Standard,Organic
+1132,Zoe Johnson,zoe.johnson@icloud.com,41,Female,Sydney,2023-06-18,Basic,Paid
+1133,Lucas Moore,lucas.moore@hotmail.com,38,Male,Boston,2023-03-31,Basic,Organic
+1134,Jessica Jones,jessica.jones@outlook.com,37,Female,Toronto,2022-11-29,Basic,Paid
+1135,Henrik Young,henrik.young@hotmail.com,27,Male,London,2023-07-19,Standard,Organic
+1136,Andrew Martin,andrew.martin@outlook.com,43,Male,San Francisco,2022-04-08,Basic,Organic
+1137,Ryan Wright,ryan.wright@hotmail.com,26,Male,Dublin,2022-04-06,Basic,Referral
+1138,Ryan Hall,ryan.hall@gmail.com,36,Male,Toronto,2022-12-04,Standard,Paid
+1139,Hannah Johnson,hannah.johnson@outlook.com,36,Female,Seattle,2023-08-15,Standard,Organic
+1140,Chris Thomas,chris.thomas@protonmail.com,32,Male,Berlin,2023-08-11,Basic,Paid
+1141,Zoe Young,zoe.young@icloud.com,37,Female,New York,2022-10-01,Basic,Organic
+1142,Amelia Thomas,amelia.thomas@gmail.com,28,Female,Los Angeles,2023-02-15,Basic,Referral
+1143,Daniel Walker,daniel.walker@yahoo.com,32,Other,Boston,2022-06-11,Basic,Referral
+1144,Mia Young,mia.young@gmail.com,45,Female,Los Angeles,2023-09-25,Basic,Organic
+1145,Jack Lewis,jack.lewis@protonmail.com,33,Male,Austin,2023-06-09,Basic,Paid
+1146,Felix Lewis,felix.lewis@protonmail.com,38,Male,New York,2023-02-09,Premium,Organic
+1147,Matthew Jones,matthew.jones@outlook.com,30,Male,Los Angeles,2023-05-25,Standard,Organic
+1148,Andrew Walker,andrew.walker@protonmail.com,43,Male,Amsterdam,2022-03-15,Basic,Referral
+1149,Oliver Williams,oliver.williams@outlook.com,36,Male,Toronto,2023-03-04,Basic,Paid
+1150,Liam Young,liam.young@hotmail.com,43,Other,Melbourne,2022-04-01,Basic,Organic
+1151,Ethan Walker,ethan.walker@gmail.com,32,Male,Austin,2022-12-14,Basic,Referral
+1152,Sebastian Brown,sebastian.brown@protonmail.com,34,Male,Sydney,2022-12-24,Basic,Social
+1153,Megan Davis,megan.davis@gmail.com,28,Female,Chicago,2023-09-09,Basic,Referral
+1154,Sebastian Lewis,sebastian.lewis@hotmail.com,40,Male,Berlin,2023-04-05,Standard,Referral
+1155,Zoe Taylor,zoe.taylor@icloud.com,31,Female,San Francisco,2023-04-26,Basic,Organic
+1156,Michael Thomas,michael.thomas@protonmail.com,26,Male,Boston,2022-02-08,Basic,Referral
+1157,David Young,david.young@protonmail.com,34,Male,Boston,2023-07-22,Premium,Referral
+1158,Felix King,felix.king@yahoo.com,31,Male,Boston,2022-06-04,Premium,Paid
+1159,Amelia Williams,amelia.williams@protonmail.com,37,Female,New York,2023-03-25,Premium,Paid
+1160,Grace Thomas,grace.thomas@outlook.com,32,Female,Berlin,2023-09-05,Basic,Paid
+1161,Liam Brown,liam.brown@protonmail.com,38,Male,Austin,2023-09-10,Premium,Organic
+1162,Megan Thomas,megan.thomas@outlook.com,49,Female,London,2023-02-06,Basic,Referral
+1163,Lars Moore,lars.moore@icloud.com,41,Male,Amsterdam,2023-06-24,Basic,Paid
+1164,Sarah Thomas,sarah.thomas@outlook.com,28,Female,Chicago,2023-05-13,Basic,Social
+1165,Tyler Brown,tyler.brown@protonmail.com,41,Male,Dublin,2023-06-24,Basic,Organic
+1166,Megan Young,megan.young@hotmail.com,28,Female,Chicago,2022-06-19,Standard,Organic
+1167,Andrew Clark,andrew.clark@protonmail.com,30,Male,Berlin,2023-04-05,Basic,Organic
+1168,Charlotte Miller,charlotte.miller@outlook.com,38,Other,Toronto,2023-03-28,Standard,Organic
+1169,Henrik Martin,henrik.martin@yahoo.com,42,Male,Amsterdam,2022-05-22,Premium,Organic
+1170,Noah Hall,noah.hall@gmail.com,39,Male,Denver,2022-05-08,Basic,Referral
+1171,Henrik Jones,henrik.jones@hotmail.com,26,Male,Melbourne,2023-04-07,Premium,Social
+1172,Ethan Walker,ethan.walker@outlook.com,29,Male,Singapore,2023-01-19,Basic,Organic
+1173,Sebastian Taylor,sebastian.taylor@yahoo.com,28,Male,Austin,2023-04-29,Standard,Organic
+1174,Lauren Young,lauren.young@gmail.com,46,Female,New York,2022-08-09,Premium,Paid
+1175,Ingrid Martin,ingrid.martin@gmail.com,41,Female,Chicago,2022-05-05,Basic,Paid
+1176,Lauren Williams,lauren.williams@gmail.com,43,Female,Boston,2023-07-03,Basic,Paid
+1177,Ryan Anderson,ryan.anderson@hotmail.com,22,Male,Seattle,2023-08-08,Basic,Paid
+1178,Noah Williams,noah.williams@protonmail.com,35,Male,Berlin,2023-06-04,Standard,Organic
+1179,Sebastian Moore,sebastian.moore@outlook.com,30,Male,New York,2022-03-11,Basic,Referral
+1180,Mia Taylor,mia.taylor@yahoo.com,25,Female,Toronto,2022-06-29,Premium,Paid
+1181,Charlotte King,charlotte.king@yahoo.com,42,Other,New York,2023-04-14,Basic,Organic
+1182,Emily Taylor,emily.taylor@outlook.com,35,Female,Zurich,2023-07-11,Standard,Organic
+1183,Charlotte Thomas,charlotte.thomas@gmail.com,44,Female,Seattle,2022-05-08,Standard,Paid
+1184,Oliver Moore,oliver.moore@outlook.com,50,Male,Boston,2023-05-25,Basic,Referral
+1185,David Martin,david.martin@gmail.com,33,Male,Singapore,2022-07-04,Standard,Organic
+1186,Tyler Anderson,tyler.anderson@hotmail.com,36,Male,San Francisco,2023-03-31,Basic,Organic
+1187,Grace Young,grace.young@hotmail.com,30,Female,Zurich,2022-02-28,Basic,Paid
+1188,Daniel Smith,daniel.smith@yahoo.com,43,Male,London,2023-03-25,Basic,Organic
+1189,Grace Thomas,grace.thomas@hotmail.com,48,Female,New York,2022-06-07,Standard,Social
+1190,David Allen,david.allen@yahoo.com,35,Male,San Francisco,2022-10-13,Basic,Organic
+1191,Freya Walker,freya.walker@hotmail.com,46,Female,Los Angeles,2022-09-24,Standard,Organic
+1192,Freya Miller,freya.miller1@yahoo.com,43,Female,Boston,2023-04-01,Premium,Referral
+1193,Sebastian Wright,sebastian.wright1@icloud.com,26,Other,Toronto,2022-11-04,Premium,Referral
+1194,Olivia Thomas,olivia.thomas@protonmail.com,29,Female,Zurich,2022-05-23,Basic,Paid
+1195,Felix Thomas,felix.thomas@hotmail.com,42,Male,Toronto,2023-09-19,Premium,Organic
+1196,Lucas Walker,lucas.walker@hotmail.com,41,Male,Amsterdam,2022-03-17,Basic,Organic
+1197,Oliver Wright,oliver.wright@protonmail.com,31,Male,Sydney,2023-07-19,Standard,Organic
+1198,Emma Walker,emma.walker@gmail.com,43,Other,Denver,2022-11-08,Basic,Organic
+1199,Grace Walker,grace.walker@outlook.com,43,Female,Austin,2023-07-19,Basic,Paid
+1200,Jessica Walker,jessica.walker@icloud.com,28,Female,Melbourne,2022-06-07,Basic,Paid
+1201,Amelia Allen,amelia.allen@gmail.com,42,Female,New York,2022-02-16,Premium,Referral
+1202,Matthew Allen,matthew.allen@hotmail.com,37,Male,New York,2023-07-13,Basic,Social
+1203,Ethan Anderson,ethan.anderson@hotmail.com,26,Male,New York,2023-03-27,Basic,Paid
+1204,Ryan Taylor,ryan.taylor@icloud.com,31,Male,Zurich,2022-12-20,Premium,Organic
+1205,Lars Brown,lars.brown@outlook.com,29,Male,Los Angeles,2023-04-06,Basic,Organic
+1206,Ethan Young,ethan.young1@yahoo.com,49,Male,Sydney,2022-12-02,Premium,Referral
+1207,Daniel Lewis,daniel.lewis@protonmail.com,34,Male,Sydney,2023-05-25,Basic,Social
+1208,Sophia Miller,sophia.miller@protonmail.com,31,Female,New York,2023-05-22,Standard,Referral
+1209,Charlotte Hall,charlotte.hall@gmail.com,43,Female,San Francisco,2022-09-28,Standard,Referral
+1210,Ethan Johnson,ethan.johnson@protonmail.com,35,Male,Seattle,2022-10-23,Basic,Paid
+1211,Isabella Young,isabella.young@icloud.com,37,Female,Los Angeles,2022-04-10,Basic,Referral
+1212,Noah Jones,noah.jones@yahoo.com,36,Male,San Francisco,2022-02-11,Basic,Organic
+1213,Lucas Walker,lucas.walker1@yahoo.com,36,Male,Denver,2022-12-02,Premium,Organic
+1214,Connor Anderson,connor.anderson@protonmail.com,31,Male,Amsterdam,2023-06-30,Standard,Paid
+1215,James Thomas,james.thomas@outlook.com,38,Male,Zurich,2023-08-21,Basic,Referral
+1216,Sarah Young,sarah.young@hotmail.com,30,Female,London,2023-08-16,Standard,Referral
+1217,Olivia Walker,olivia.walker@icloud.com,39,Female,Berlin,2023-01-25,Basic,Paid
+1218,Chris Miller,chris.miller@gmail.com,33,Male,San Francisco,2023-02-27,Standard,Paid
+1219,Freya Johnson,freya.johnson@icloud.com,28,Female,Chicago,2022-11-29,Premium,Paid
+1220,Daniel Clark,daniel.clark@protonmail.com,31,Male,Seattle,2022-09-28,Standard,Organic
+1221,Lars Anderson,lars.anderson@yahoo.com,48,Male,Zurich,2022-10-23,Standard,Paid
+1222,Lucas Thomas,lucas.thomas@protonmail.com,47,Male,Amsterdam,2022-10-08,Basic,Paid
+1223,Chloe Thomas,chloe.thomas@yahoo.com,30,Female,Austin,2022-03-22,Basic,Paid
+1224,Lucas Miller,lucas.miller@yahoo.com,43,Male,Austin,2023-07-30,Standard,Organic
+1225,Mia Davis,mia.davis@yahoo.com,25,Female,Sydney,2022-08-20,Standard,Organic
+1226,Lucas Brown,lucas.brown@icloud.com,41,Male,New York,2023-07-18,Premium,Organic
+1227,Freya Lewis,freya.lewis@icloud.com,29,Female,Stockholm,2022-11-25,Basic,Organic
+1228,Mia Davis,mia.davis@protonmail.com,40,Female,Dublin,2022-02-08,Premium,Organic
+1229,Olivia Johnson,olivia.johnson@hotmail.com,41,Female,Chicago,2022-10-24,Premium,Organic
+1230,Ashley Taylor,ashley.taylor@outlook.com,33,Female,London,2023-06-21,Standard,Social
+1231,Lauren Wilson,lauren.wilson@yahoo.com,42,Female,Seattle,2023-04-15,Standard,Referral
+1232,Liam Anderson,liam.anderson@protonmail.com,38,Male,Chicago,2023-09-18,Premium,Referral
+1233,Ingrid Taylor,ingrid.taylor@gmail.com,32,Female,New York,2022-05-24,Standard,Social
+1234,Ethan Davis,ethan.davis@hotmail.com,40,Male,Stockholm,2022-11-06,Standard,Paid
+1235,Noah Davis,noah.davis@gmail.com,38,Male,Boston,2022-06-13,Basic,Paid
+1236,Charlotte Brown,charlotte.brown@icloud.com,46,Female,Austin,2023-09-22,Basic,Social
+1237,Oliver Young,oliver.young@outlook.com,33,Male,Toronto,2023-04-28,Standard,Referral
+1238,Sophia Wright,sophia.wright@protonmail.com,44,Female,New York,2023-04-03,Standard,Organic
+1239,Ashley Johnson,ashley.johnson@protonmail.com,46,Female,Chicago,2023-07-04,Basic,Organic
+1240,Ashley Wright,ashley.wright@yahoo.com,39,Female,Boston,2023-06-07,Basic,Organic
+1241,Jack Clark,jack.clark@protonmail.com,25,Male,Boston,2022-11-12,Standard,Organic
+1242,Emma Allen,emma.allen@gmail.com,25,Female,Seattle,2022-03-07,Standard,Organic
+1243,Freya Johnson,freya.johnson@outlook.com,32,Female,Berlin,2023-03-07,Basic,Referral
+1244,Ethan Moore,ethan.moore@gmail.com,38,Male,London,2023-07-07,Basic,Referral
+1245,Lars Moore,lars.moore@protonmail.com,27,Male,Zurich,2022-01-04,Standard,Social
+1246,Lars Martin,lars.martin@protonmail.com,32,Male,Chicago,2023-04-17,Basic,Organic
+1247,Ashley Johnson,ashley.johnson@icloud.com,33,Female,Berlin,2022-01-17,Basic,Organic
+1248,Lauren Young,lauren.young@icloud.com,39,Female,New York,2022-02-15,Basic,Organic
+1249,Michael Jones,michael.jones@protonmail.com,52,Male,Chicago,2023-08-13,Basic,Paid
+1250,Amelia Davis,amelia.davis@outlook.com,44,Female,Zurich,2023-06-18,Basic,Organic
+1251,Felix Garcia,felix.garcia@icloud.com,38,Male,Toronto,2022-02-18,Premium,Social
+1252,Ingrid Taylor,ingrid.taylor@icloud.com,33,Female,Los Angeles,2023-01-21,Basic,Paid
+1253,Andrew Anderson,andrew.anderson@icloud.com,28,Male,Boston,2022-03-01,Standard,Social
+1254,Megan Moore,megan.moore@yahoo.com,30,Female,Seattle,2022-03-22,Premium,Referral
+1255,Matthew Johnson,matthew.johnson@outlook.com,32,Male,Vancouver,2022-02-10,Premium,Organic
+1256,Elin Miller,elin.miller@hotmail.com,29,Female,Sydney,2022-11-07,Premium,Organic
+1257,Ashley Lewis,ashley.lewis@yahoo.com,39,Female,London,2023-02-11,Premium,Paid
+1258,Chloe Clark,chloe.clark@protonmail.com,37,Female,Austin,2023-01-04,Standard,Paid
+1259,Lucas Taylor,lucas.taylor@yahoo.com,32,Male,San Francisco,2023-07-31,Premium,Referral
+1260,Lars Allen,lars.allen@protonmail.com,39,Male,Austin,2022-07-20,Basic,Organic
+1261,Freya Hall,freya.hall@icloud.com,48,Female,Seattle,2023-05-16,Premium,Paid
+1262,Daniel Thomas,daniel.thomas@yahoo.com,28,Male,Toronto,2022-07-08,Premium,Paid
+1263,Emily Walker,emily.walker@gmail.com,43,Female,New York,2022-02-19,Standard,Paid
+1264,Sophia Williams,sophia.williams@icloud.com,28,Female,Chicago,2023-04-12,Basic,Paid
+1265,Zoe Lewis,zoe.lewis@icloud.com,34,Female,New York,2023-07-19,Basic,Organic
+1266,Elin Anderson,elin.anderson@gmail.com,34,Female,London,2023-03-17,Premium,Social
+1267,Chris Walker,chris.walker@yahoo.com,29,Male,Vancouver,2022-09-16,Premium,Organic
+1268,Noah Moore,noah.moore@hotmail.com,36,Male,Singapore,2022-08-20,Basic,Referral
+1269,Sebastian Johnson,sebastian.johnson@gmail.com,32,Male,Seattle,2023-05-03,Basic,Organic
+1270,Lucas Martin,lucas.martin@icloud.com,41,Male,Toronto,2022-04-08,Premium,Social
+1271,Felix Lewis,felix.lewis@outlook.com,25,Male,New York,2022-10-15,Premium,Paid
+1272,Liam Smith,liam.smith@yahoo.com,36,Male,Berlin,2023-02-12,Premium,Organic
+1273,Mia Moore,mia.moore@icloud.com,45,Female,Seattle,2022-05-24,Standard,Paid
+1274,Noah Johnson,noah.johnson@gmail.com,33,Male,Dublin,2022-12-15,Standard,Paid
+1275,Amelia Smith,amelia.smith@icloud.com,30,Female,Singapore,2023-05-18,Basic,Paid
+1276,Daniel Wright,daniel.wright@protonmail.com,38,Male,New York,2023-09-26,Basic,Organic
+1277,Joshua Jones,joshua.jones@hotmail.com,39,Male,London,2023-02-03,Basic,Organic
+1278,Tyler Clark,tyler.clark@outlook.com,40,Male,Los Angeles,2022-03-31,Basic,Paid
+1279,Hannah Brown,hannah.brown@gmail.com,26,Female,Toronto,2023-09-04,Standard,Organic
+1280,Tyler Martin,tyler.martin@hotmail.com,41,Male,Manchester,2023-07-27,Premium,Social
+1281,Olivia Wright,olivia.wright@hotmail.com,28,Female,Austin,2022-10-02,Standard,Organic
+1282,Jack Anderson,jack.anderson@hotmail.com,41,Male,Seattle,2022-09-10,Standard,Paid
+1283,Lauren Brown,lauren.brown@yahoo.com,31,Female,Melbourne,2022-12-07,Premium,Organic
+1284,Lauren Taylor,lauren.taylor@hotmail.com,42,Female,Dublin,2023-09-01,Basic,Organic
+1285,Emma Lewis,emma.lewis@outlook.com,28,Female,San Francisco,2022-11-23,Basic,Paid
+1286,Felix Davis,felix.davis@outlook.com,32,Male,Amsterdam,2023-02-07,Basic,Social
+1287,Lars Garcia,lars.garcia@icloud.com,41,Male,New York,2023-04-18,Premium,Organic
+1288,Jessica Martin,jessica.martin@icloud.com,34,Female,London,2022-09-05,Basic,Organic
+1289,Ethan Williams,ethan.williams@hotmail.com,52,Male,Boston,2023-02-15,Standard,Social
+1290,Hannah Hall,hannah.hall@gmail.com,41,Female,Seattle,2023-07-04,Standard,Social
+1291,Andrew Wright,andrew.wright@icloud.com,31,Male,London,2022-02-15,Standard,Paid
+1292,Amelia Martin,amelia.martin@gmail.com,23,Female,Austin,2023-06-07,Standard,Paid
+1293,Sophia Clark,sophia.clark@outlook.com,32,Female,Berlin,2023-08-26,Standard,Organic
+1294,Charlotte Brown,charlotte.brown@outlook.com,33,Other,Stockholm,2022-04-29,Premium,Referral
+1295,Liam Clark,liam.clark@yahoo.com,35,Male,Seattle,2022-04-10,Basic,Paid
+1296,Tyler Johnson,tyler.johnson@icloud.com,27,Male,Dublin,2022-04-22,Standard,Organic
+1297,Lucas Walker,lucas.walker@yahoo.com,35,Other,Seattle,2023-03-13,Premium,Organic
+1298,Daniel Garcia,daniel.garcia@icloud.com,38,Male,San Francisco,2023-09-21,Premium,Paid
+1299,James Miller,james.miller@yahoo.com,30,Male,London,2022-03-06,Standard,Referral
+1300,Grace Taylor,grace.taylor@yahoo.com,33,Female,Austin,2023-05-17,Standard,Paid
+1301,Zoe Moore,zoe.moore@protonmail.com,27,Female,Seattle,2023-04-14,Standard,Referral
+1302,Charlotte Young,charlotte.young@protonmail.com,26,Female,Los Angeles,2022-05-01,Basic,Organic
+1303,Ryan Walker,ryan.walker@hotmail.com,33,Male,Los Angeles,2023-01-28,Basic,Paid
+1304,Olivia Hall,olivia.hall@yahoo.com,34,Female,Los Angeles,2022-11-19,Premium,Paid
+1305,Sarah Lewis,sarah.lewis@yahoo.com,29,Female,San Francisco,2023-07-30,Standard,Paid
+1306,Hannah Clark,hannah.clark@hotmail.com,28,Female,Toronto,2022-08-14,Basic,Organic
+1307,Olivia Clark,olivia.clark@protonmail.com,40,Female,Berlin,2023-07-17,Standard,Paid
+1308,Lars Thomas,lars.thomas@protonmail.com,42,Male,New York,2023-03-28,Standard,Social
+1309,Sebastian Davis,sebastian.davis@outlook.com,44,Male,New York,2022-09-27,Basic,Referral
+1310,Chris Davis,chris.davis@yahoo.com,42,Male,Toronto,2022-12-26,Premium,Paid
+1311,Connor Jones,connor.jones1@yahoo.com,42,Male,Toronto,2023-06-30,Basic,Paid
+1312,Tyler Anderson,tyler.anderson@protonmail.com,30,Male,Dublin,2022-04-08,Basic,Referral
+1313,Michael Wilson,michael.wilson@icloud.com,27,Male,Sydney,2022-09-13,Basic,Organic
+1314,Ethan Lewis,ethan.lewis@yahoo.com,36,Male,Austin,2023-03-01,Basic,Organic
+1315,Jessica Moore,jessica.moore@protonmail.com,40,Female,London,2023-01-13,Standard,Paid
+1316,Jessica Clark,jessica.clark@icloud.com,38,Female,Seattle,2022-03-06,Standard,Organic
+1317,Jack Lewis,jack.lewis@outlook.com,31,Other,Austin,2023-07-15,Standard,Paid
+1318,Liam Wright,liam.wright@gmail.com,25,Male,Vancouver,2023-04-16,Basic,Social
+1319,Oliver Smith,oliver.smith@hotmail.com,29,Male,London,2022-05-16,Premium,Organic
+1320,Isabella Williams,isabella.williams1@outlook.com,30,Female,Seattle,2022-06-19,Basic,Paid
+1321,Sophia Martin,sophia.martin@icloud.com,26,Female,New York,2022-08-07,Standard,Organic
+1322,Oliver Smith,oliver.smith@gmail.com,39,Male,Amsterdam,2023-03-09,Standard,Paid
+1323,David Brown,david.brown@gmail.com,31,Male,Sydney,2022-05-21,Basic,Referral
+1324,Megan Williams,megan.williams@protonmail.com,36,Female,Vancouver,2022-06-18,Basic,Referral
+1325,Megan Martin,megan.martin@protonmail.com,38,Female,Dublin,2022-03-30,Premium,Organic
+1326,Ethan Thomas,ethan.thomas@hotmail.com,31,Male,Los Angeles,2022-10-11,Standard,Organic
+1327,Zoe Anderson,zoe.anderson@icloud.com,24,Female,Dublin,2022-11-05,Basic,Paid
+1328,Ethan Anderson,ethan.anderson@icloud.com,25,Male,Sydney,2022-09-03,Standard,Organic
+1329,Connor Williams,connor.williams@protonmail.com,45,Male,New York,2023-01-05,Premium,Organic
+1330,Mia Martin,mia.martin@outlook.com,35,Female,Los Angeles,2023-04-28,Premium,Referral
+1331,David Smith,david.smith@outlook.com,29,Male,Melbourne,2023-02-12,Standard,Paid
+1332,Hannah Martin,hannah.martin@icloud.com,32,Female,London,2023-07-05,Standard,Organic
+1333,Henrik Miller,henrik.miller@yahoo.com,35,Male,San Francisco,2022-03-09,Basic,Paid
+1334,Sophia Johnson,sophia.johnson@yahoo.com,26,Female,San Francisco,2023-04-10,Standard,Organic
+1335,Olivia Brown,olivia.brown@gmail.com,39,Female,London,2022-06-17,Standard,Organic
+1336,Isabella Garcia,isabella.garcia@outlook.com,27,Female,Berlin,2022-10-03,Standard,Organic
+1337,Amelia Martin,amelia.martin@outlook.com,35,Female,Austin,2023-08-14,Standard,Paid
+1338,Emily Lewis,emily.lewis@protonmail.com,28,Female,Los Angeles,2022-04-16,Premium,Paid
+1339,Henrik Smith,henrik.smith@gmail.com,44,Male,New York,2022-02-17,Standard,Organic
+1340,Michael Hall,michael.hall@icloud.com,40,Male,San Francisco,2022-11-26,Basic,Social
+1341,David Allen,david.allen@outlook.com,27,Male,London,2022-02-23,Basic,Referral
+1342,Megan Williams,megan.williams@hotmail.com,44,Other,Berlin,2022-11-15,Basic,Paid
+1343,Matthew Anderson,matthew.anderson@protonmail.com,41,Male,Manchester,2022-09-06,Standard,Paid
+1344,Matthew Hall,matthew.hall@yahoo.com,28,Male,Melbourne,2022-01-25,Basic,Organic
+1345,Sarah Taylor,sarah.taylor@gmail.com,40,Female,Seattle,2022-11-11,Basic,Paid
+1346,Lucas Johnson,lucas.johnson@yahoo.com,39,Male,New York,2022-08-26,Premium,Paid
+1347,Grace Clark,grace.clark@icloud.com,26,Female,New York,2022-05-17,Standard,Organic
+1348,Emily Martin,emily.martin@icloud.com,49,Female,Chicago,2022-09-25,Premium,Social
+1349,Liam Taylor,liam.taylor@hotmail.com,30,Male,New York,2022-07-27,Basic,Referral
+1350,Chris Garcia,chris.garcia@hotmail.com,34,Male,San Francisco,2023-07-03,Basic,Referral
+1351,Oliver Wilson,oliver.wilson@gmail.com,26,Male,Amsterdam,2022-11-08,Premium,Paid
+1352,Liam Jones,liam.jones@gmail.com,39,Male,Stockholm,2023-02-10,Standard,Paid
+1353,Daniel Smith,daniel.smith@hotmail.com,44,Male,Toronto,2023-07-18,Basic,Paid
+1354,Megan Brown,megan.brown@gmail.com,26,Female,Berlin,2022-08-16,Basic,Referral
+1355,Sebastian King,sebastian.king@gmail.com,36,Male,Austin,2022-03-18,Basic,Organic
+1356,Lauren Jones,lauren.jones@gmail.com,46,Female,Amsterdam,2022-12-06,Basic,Social
+1357,Felix Martin,felix.martin@icloud.com,32,Male,New York,2023-03-13,Basic,Organic
+1358,Joshua Clark,joshua.clark@yahoo.com,25,Male,Vancouver,2022-09-09,Standard,Paid
+1359,Freya Johnson,freya.johnson@gmail.com,30,Female,Los Angeles,2022-07-24,Standard,Referral
+1360,Lars Smith,lars.smith@hotmail.com,41,Male,Seattle,2023-07-12,Standard,Organic
+1361,Amelia Moore,amelia.moore@outlook.com,28,Female,Austin,2022-08-13,Basic,Referral
+1362,Lucas Walker,lucas.walker@outlook.com,41,Male,Singapore,2022-06-13,Basic,Paid
+1363,Michael Davis,michael.davis@protonmail.com,43,Male,Amsterdam,2022-12-30,Premium,Social
+1364,Andrew Allen,andrew.allen@outlook.com,42,Male,London,2023-08-29,Basic,Referral
+1365,Mia Jones,mia.jones@protonmail.com,48,Female,Dublin,2023-05-20,Standard,Organic
+1366,Michael Davis,michael.davis1@yahoo.com,24,Male,Boston,2022-12-06,Premium,Organic
+1367,Daniel Taylor,daniel.taylor@gmail.com,24,Male,Toronto,2022-05-26,Standard,Referral
+1368,Jessica Thomas,jessica.thomas@icloud.com,48,Female,San Francisco,2022-04-14,Basic,Organic
+1369,Emma King,emma.king@hotmail.com,37,Other,Los Angeles,2023-07-30,Standard,Social
+1370,Sophia Wright,sophia.wright1@yahoo.com,32,Female,Manchester,2022-10-29,Basic,Referral
+1371,Mia Moore,mia.moore@protonmail.com,24,Female,Vancouver,2023-09-19,Basic,Paid
+1372,Megan Taylor,megan.taylor@icloud.com,26,Female,Seattle,2022-11-24,Basic,Referral
+1373,Sebastian Taylor,sebastian.taylor@hotmail.com,23,Male,Chicago,2022-03-11,Basic,Referral
+1374,Emily Moore,emily.moore@hotmail.com,40,Female,Stockholm,2023-02-28,Standard,Organic
+1375,Ashley Lewis,ashley.lewis@protonmail.com,38,Female,London,2022-06-16,Standard,Referral
+1376,James Taylor,james.taylor@outlook.com,48,Male,New York,2022-06-24,Premium,Organic
+1377,David Taylor,david.taylor@protonmail.com,51,Male,Sydney,2022-02-01,Basic,Paid
+1378,Hannah Garcia,hannah.garcia@gmail.com,27,Female,Chicago,2022-07-14,Basic,Paid
+1379,Elin Wilson,elin.wilson1@outlook.com,30,Female,New York,2023-02-07,Standard,Referral
+1380,Noah Smith,noah.smith@hotmail.com,26,Male,Amsterdam,2023-09-07,Standard,Organic
+1381,Sebastian Anderson,sebastian.anderson@gmail.com,34,Male,Los Angeles,2023-02-12,Standard,Referral
+1382,Sebastian Hall,sebastian.hall@hotmail.com,28,Male,Sydney,2023-01-14,Basic,Organic
+1383,Joshua Davis,joshua.davis@outlook.com,36,Male,Los Angeles,2022-04-10,Basic,Organic
+1384,Mia Davis,mia.davis1@gmail.com,43,Female,Amsterdam,2023-03-05,Premium,Paid
+1385,Mia Davis,mia.davis@hotmail.com,30,Female,San Francisco,2022-02-05,Standard,Social
+1386,Zoe Jones,zoe.jones@gmail.com,48,Female,San Francisco,2022-06-21,Premium,Referral
+1387,Jack Williams,jack.williams@icloud.com,33,Male,Singapore,2022-06-01,Premium,Organic
+1388,Jessica Williams,jessica.williams@hotmail.com,35,Female,Toronto,2022-10-10,Standard,Social
+1389,Connor Allen,connor.allen@protonmail.com,41,Male,Los Angeles,2022-06-03,Basic,Paid
+1390,Ashley Brown,ashley.brown@protonmail.com,41,Female,Berlin,2023-07-03,Premium,Referral
+1391,Sebastian Lewis,sebastian.lewis@protonmail.com,37,Male,New York,2022-10-10,Basic,Paid
+1392,Chloe Johnson,chloe.johnson@hotmail.com,45,Female,Seattle,2022-09-01,Basic,Paid
+1393,Noah Smith,noah.smith@outlook.com,42,Male,Austin,2022-10-15,Premium,Referral
+1394,Sophia Jones,sophia.jones@outlook.com,50,Female,San Francisco,2022-11-25,Basic,Paid
+1395,Emma Clark,emma.clark@yahoo.com,46,Female,San Francisco,2023-05-12,Standard,Referral
+1396,Ingrid Garcia,ingrid.garcia@gmail.com,31,Female,Denver,2022-05-19,Standard,Paid
+1397,Olivia Miller,olivia.miller@yahoo.com,43,Female,Chicago,2023-04-13,Basic,Organic
+1398,Noah Clark,noah.clark@protonmail.com,32,Male,Melbourne,2022-02-01,Basic,Paid
+1399,Lucas Allen,lucas.allen@protonmail.com,31,Male,Los Angeles,2022-09-22,Standard,Paid
+1400,Ethan Johnson,ethan.johnson1@protonmail.com,41,Male,Chicago,2022-08-15,Standard,Paid
+1401,Jack Walker,jack.walker1@icloud.com,23,Male,Melbourne,2022-06-27,Standard,Organic
+1402,Tyler King,tyler.king@outlook.com,33,Male,Seattle,2022-12-24,Standard,Organic
+1403,Henrik Young,henrik.young1@protonmail.com,27,Male,Denver,2023-01-19,Standard,Paid
+1404,Chris Lewis,chris.lewis@gmail.com,31,Male,Austin,2022-11-29,Premium,Organic
+1405,Charlotte Miller,charlotte.miller@yahoo.com,35,Female,Chicago,2022-02-28,Premium,Referral
+1406,Amelia Wright,amelia.wright@yahoo.com,39,Female,London,2022-10-30,Basic,Paid
+1407,Michael Allen,michael.allen@icloud.com,52,Male,Amsterdam,2022-12-18,Standard,Organic
+1408,Freya Wright,freya.wright@outlook.com,34,Female,Dublin,2023-07-26,Basic,Organic
+1409,Joshua Hall,joshua.hall@yahoo.com,48,Male,Sydney,2022-04-02,Basic,Organic
+1410,Hannah Taylor,hannah.taylor@outlook.com,30,Female,Austin,2022-05-01,Standard,Referral
+1411,Zoe Williams,zoe.williams@hotmail.com,45,Female,Denver,2023-01-26,Standard,Paid
+1412,Megan Jones,megan.jones@yahoo.com,31,Female,Zurich,2023-04-14,Basic,Referral
+1413,David Lewis,david.lewis@outlook.com,37,Male,Los Angeles,2022-03-01,Basic,Organic
+1414,Olivia Allen,olivia.allen@yahoo.com,34,Female,Berlin,2022-04-01,Basic,Paid
+1415,Jack Lewis,jack.lewis@hotmail.com,23,Male,Denver,2023-01-18,Premium,Referral
+1416,Ingrid Miller,ingrid.miller@gmail.com,38,Female,Vancouver,2022-09-12,Basic,Referral
+1417,Chris Moore,chris.moore@protonmail.com,36,Male,Los Angeles,2022-02-16,Basic,Organic
+1418,Zoe Walker,zoe.walker@outlook.com,33,Female,London,2022-05-18,Basic,Social
+1419,Matthew Garcia,matthew.garcia@hotmail.com,24,Male,Chicago,2022-05-15,Basic,Organic
+1420,Ashley Thomas,ashley.thomas@icloud.com,38,Female,New York,2022-09-19,Standard,Paid
+1421,Emily Wright,emily.wright@gmail.com,38,Female,New York,2022-04-29,Basic,Organic
+1422,Freya Jones,freya.jones@yahoo.com,39,Female,London,2022-11-05,Basic,Organic
+1423,Zoe Young,zoe.young1@yahoo.com,33,Female,Sydney,2023-06-08,Standard,Organic
+1424,Chris Lewis,chris.lewis@yahoo.com,37,Male,Berlin,2023-06-20,Premium,Organic
+1425,Daniel Johnson,daniel.johnson@protonmail.com,34,Male,Chicago,2023-05-08,Basic,Organic
+1426,Ashley Allen,ashley.allen@icloud.com,34,Female,Melbourne,2023-06-08,Basic,Referral
+1427,Sophia Clark,sophia.clark1@outlook.com,33,Female,New York,2022-06-28,Premium,Referral
+1428,Liam Martin,liam.martin@icloud.com,27,Male,Dublin,2022-02-16,Basic,Organic
+1429,Amelia Thomas,amelia.thomas@hotmail.com,48,Female,Austin,2022-04-06,Basic,Organic
+1430,Ethan Clark,ethan.clark@outlook.com,43,Male,London,2023-05-05,Standard,Paid
+1431,Ashley Jones,ashley.jones@icloud.com,39,Female,Zurich,2022-06-13,Basic,Social
+1432,Felix Wright,felix.wright@hotmail.com,28,Male,Seattle,2023-01-03,Standard,Referral
+1433,Megan Lewis,megan.lewis@hotmail.com,27,Female,San Francisco,2022-02-17,Basic,Paid
+1434,Henrik Allen,henrik.allen@icloud.com,36,Male,Zurich,2022-12-13,Standard,Paid
+1435,Hannah Wright,hannah.wright@icloud.com,30,Female,Seattle,2023-01-30,Basic,Referral
+1436,Zoe Johnson,zoe.johnson@gmail.com,37,Female,Los Angeles,2023-04-26,Premium,Referral
+1437,Lucas Taylor,lucas.taylor1@outlook.com,50,Male,New York,2022-08-17,Standard,Organic
+1438,Jessica Clark,jessica.clark@hotmail.com,42,Female,San Francisco,2023-05-26,Basic,Organic
+1439,Sebastian Smith,sebastian.smith@gmail.com,32,Male,New York,2023-07-17,Basic,Organic
+1440,Zoe King,zoe.king@outlook.com,45,Female,Toronto,2023-04-13,Premium,Organic
+1441,Andrew Clark,andrew.clark@outlook.com,35,Male,Vancouver,2023-04-30,Standard,Organic
+1442,Chris Wright,chris.wright@yahoo.com,22,Male,Seattle,2022-10-26,Standard,Organic
+1443,Daniel Lewis,daniel.lewis@yahoo.com,42,Male,Berlin,2023-02-24,Basic,Paid
+1444,Ethan Miller,ethan.miller@hotmail.com,42,Male,Chicago,2022-12-13,Basic,Paid
+1445,Mia Brown,mia.brown@hotmail.com,33,Female,Toronto,2023-06-01,Basic,Paid
+1446,Emily Hall,emily.hall@hotmail.com,43,Female,Boston,2023-06-05,Standard,Social
+1447,Olivia Jones,olivia.jones@gmail.com,32,Female,Vancouver,2022-11-26,Standard,Organic
+1448,Lucas Wilson,lucas.wilson@hotmail.com,49,Other,Zurich,2023-04-09,Premium,Organic
+1449,Ingrid Anderson,ingrid.anderson@icloud.com,35,Female,Austin,2023-07-21,Standard,Organic
+1450,Charlotte Wright,charlotte.wright@outlook.com,46,Female,Los Angeles,2022-07-02,Standard,Paid
+1451,Chris Thomas,chris.thomas1@hotmail.com,36,Male,Melbourne,2023-03-04,Standard,Referral
+1452,Hannah Smith,hannah.smith@protonmail.com,27,Female,San Francisco,2022-02-24,Standard,Organic
+1453,Olivia Anderson,olivia.anderson@icloud.com,30,Female,Dublin,2022-10-30,Basic,Paid
+1454,Oliver Brown,oliver.brown@protonmail.com,44,Male,Manchester,2022-08-18,Standard,Paid
+1455,Tyler Wright,tyler.wright@gmail.com,47,Male,San Francisco,2022-11-17,Premium,Organic
+1456,Emma Young,emma.young@hotmail.com,43,Female,Melbourne,2023-01-12,Standard,Paid
+1457,Emma Anderson,emma.anderson@hotmail.com,28,Female,London,2022-07-11,Premium,Referral
+1458,Michael Martin,michael.martin@outlook.com,35,Male,Los Angeles,2023-08-22,Premium,Organic
+1459,Ryan Johnson,ryan.johnson@yahoo.com,47,Male,Vancouver,2023-09-23,Premium,Organic
+1460,Elin Thomas,elin.thomas@gmail.com,41,Female,Austin,2022-08-14,Premium,Paid
+1461,Olivia Martin,olivia.martin@protonmail.com,35,Female,New York,2022-08-15,Premium,Paid
+1462,Tyler Miller,tyler.miller@protonmail.com,35,Male,Singapore,2022-01-10,Basic,Organic
+1463,Sebastian Young,sebastian.young@protonmail.com,30,Male,New York,2022-11-25,Basic,Referral
+1464,Joshua Hall,joshua.hall@icloud.com,30,Male,Melbourne,2023-01-19,Standard,Paid
+1465,Tyler King,tyler.king@yahoo.com,31,Male,New York,2022-04-09,Basic,Social
+1466,Sarah King,sarah.king@gmail.com,29,Female,Vancouver,2022-08-07,Premium,Paid
+1467,Lars Martin,lars.martin@icloud.com,42,Male,New York,2022-06-07,Basic,Referral
+1468,David Johnson,david.johnson@yahoo.com,41,Male,Toronto,2023-08-12,Premium,Social
+1469,Oliver King,oliver.king@hotmail.com,33,Male,New York,2022-05-02,Standard,Paid
+1470,Mia Johnson,mia.johnson@icloud.com,43,Female,Seattle,2023-05-30,Basic,Referral
+1471,David Anderson,david.anderson@hotmail.com,32,Male,Amsterdam,2022-02-01,Standard,Paid
+1472,Ethan Hall,ethan.hall@outlook.com,49,Male,Los Angeles,2023-01-18,Premium,Organic
+1473,Megan Brown,megan.brown1@gmail.com,36,Female,San Francisco,2023-07-15,Premium,Organic
+1474,Grace Miller,grace.miller@hotmail.com,46,Female,Dublin,2022-05-26,Basic,Organic
+1475,Emma Brown,emma.brown@yahoo.com,38,Female,Toronto,2022-02-25,Premium,Social
+1476,Isabella King,isabella.king@protonmail.com,26,Other,London,2022-09-14,Basic,Referral
+1477,Liam Thomas,liam.thomas@yahoo.com,38,Male,Chicago,2022-10-19,Standard,Social
+1478,Oliver Taylor,oliver.taylor@protonmail.com,38,Male,London,2022-06-06,Standard,Organic
+1479,Jack Garcia,jack.garcia@gmail.com,31,Male,Berlin,2023-03-23,Basic,Organic
+1480,Amelia Lewis,amelia.lewis@hotmail.com,33,Female,Berlin,2023-05-14,Standard,Organic
+1481,Isabella Jones,isabella.jones@protonmail.com,29,Female,Manchester,2022-03-20,Standard,Referral
+1482,Sarah Allen,sarah.allen@protonmail.com,32,Female,Vancouver,2022-02-07,Standard,Paid
+1483,Charlotte King,charlotte.king1@outlook.com,32,Other,Sydney,2023-08-27,Standard,Organic
+1484,Henrik Williams,henrik.williams@hotmail.com,32,Male,New York,2022-09-02,Premium,Referral
+1485,Olivia Walker,olivia.walker@yahoo.com,33,Female,Los Angeles,2023-08-03,Standard,Social
+1486,Freya Thomas,freya.thomas@gmail.com,29,Female,Boston,2022-03-06,Basic,Organic
+1487,Ingrid Thomas,ingrid.thomas@hotmail.com,34,Female,Boston,2022-02-17,Basic,Paid
+1488,Henrik King,henrik.king@outlook.com,43,Male,Austin,2023-07-12,Standard,Organic
+1489,Felix King,felix.king@gmail.com,35,Male,Seattle,2022-08-17,Standard,Organic
+1490,Freya Lewis,freya.lewis@protonmail.com,23,Female,Sydney,2023-03-27,Basic,Organic
+1491,Emma Jones,emma.jones@yahoo.com,28,Female,Vancouver,2022-05-02,Standard,Paid
+1492,Chris Lewis,chris.lewis@icloud.com,34,Male,Chicago,2022-06-15,Standard,Paid
+1493,Ryan Allen,ryan.allen@protonmail.com,28,Male,Vancouver,2022-02-10,Premium,Organic
+1494,Daniel Walker,daniel.walker@hotmail.com,36,Male,Toronto,2022-01-20,Premium,Referral
+1495,Jessica Miller,jessica.miller@hotmail.com,36,Female,Boston,2023-05-09,Basic,Referral
+1496,Mia Garcia,mia.garcia@protonmail.com,38,Female,Austin,2022-12-17,Premium,Paid
+1497,Ethan Moore,ethan.moore@yahoo.com,27,Male,Chicago,2023-06-01,Standard,Referral
+1498,Olivia Lewis,olivia.lewis@protonmail.com,36,Female,Sydney,2023-06-29,Standard,Organic
+1499,Ryan Young,ryan.young@protonmail.com,43,Male,Sydney,2023-03-18,Standard,Organic
+1500,Henrik Martin,henrik.martin1@hotmail.com,41,Male,San Francisco,2023-08-27,Premium,Social
+1501,Mia Brown,mia.brown1@yahoo.com,30,Female,Berlin,2022-03-27,Basic,Referral
+1502,Matthew Smith,matthew.smith@icloud.com,40,Male,New York,2023-06-20,Basic,Organic
+1503,Amelia Martin,amelia.martin1@gmail.com,28,Female,London,2022-09-17,Basic,Paid
+1504,Zoe Wilson,zoe.wilson@icloud.com,32,Female,Chicago,2023-07-20,Standard,Paid
+1505,Lars Lewis,lars.lewis@outlook.com,51,Male,Toronto,2023-02-12,Standard,Referral
+1506,Sophia Clark,sophia.clark@icloud.com,48,Female,Los Angeles,2023-06-05,Basic,Organic
+1507,Emily Garcia,emily.garcia@hotmail.com,49,Female,New York,2022-04-04,Premium,Paid
+1508,Jessica Williams,jessica.williams@outlook.com,29,Female,New York,2022-02-08,Standard,Social
+1509,Sebastian Walker,sebastian.walker@outlook.com,39,Male,Vancouver,2022-06-29,Standard,Paid
+1510,Henrik Anderson,henrik.anderson@yahoo.com,24,Male,Vancouver,2023-06-13,Standard,Paid
+1511,Grace Davis,grace.davis@icloud.com,22,Female,Los Angeles,2022-10-10,Standard,Organic
+1512,Felix Miller,felix.miller@protonmail.com,24,Male,London,2022-04-03,Standard,Referral
+1513,Mia Thomas,mia.thomas@outlook.com,49,Female,Austin,2023-09-13,Premium,Paid
+1514,James Wilson,james.wilson@yahoo.com,32,Male,Los Angeles,2022-03-16,Standard,Organic
+1515,Henrik Wilson,henrik.wilson@protonmail.com,42,Male,Toronto,2023-03-30,Premium,Paid
+1516,Amelia Clark,amelia.clark@icloud.com,33,Female,Toronto,2022-01-29,Standard,Organic
+1517,Andrew Wright,andrew.wright1@yahoo.com,42,Male,San Francisco,2022-12-28,Standard,Organic
+1518,Sophia Anderson,sophia.anderson@gmail.com,32,Female,Berlin,2022-12-17,Basic,Social
+1519,Noah Miller,noah.miller@protonmail.com,30,Male,Melbourne,2022-07-14,Standard,Organic
+1520,Isabella Miller,isabella.miller@yahoo.com,29,Female,Chicago,2023-09-26,Basic,Referral
+1521,David Wright,david.wright@icloud.com,34,Male,New York,2023-07-09,Premium,Referral
+1522,Liam Lewis,liam.lewis@protonmail.com,44,Male,Boston,2023-06-08,Basic,Organic
+1523,Emily Walker,emily.walker@hotmail.com,34,Female,Toronto,2023-05-30,Basic,Referral
+1524,Lauren Brown,lauren.brown@icloud.com,35,Female,Austin,2022-01-09,Basic,Organic
+1525,Amelia Thomas,amelia.thomas@protonmail.com,44,Female,Chicago,2022-09-27,Basic,Paid
+1526,Grace Garcia,grace.garcia@hotmail.com,33,Female,San Francisco,2023-01-17,Basic,Paid
+1527,Felix Jones,felix.jones@protonmail.com,38,Male,Amsterdam,2022-10-04,Premium,Paid
+1528,Emma Jones,emma.jones@icloud.com,28,Female,Amsterdam,2022-06-30,Basic,Organic
+1529,Ingrid Hall,ingrid.hall@icloud.com,31,Female,Boston,2022-09-14,Standard,Paid
+1530,Daniel Johnson,daniel.johnson@yahoo.com,42,Male,Boston,2022-04-09,Basic,Organic
+1531,Lars Hall,lars.hall@outlook.com,31,Male,San Francisco,2022-12-26,Premium,Social
+1532,Felix King,felix.king@icloud.com,35,Male,Zurich,2022-10-19,Basic,Paid
+1533,Oliver Williams,oliver.williams@hotmail.com,37,Male,Boston,2022-05-29,Premium,Paid
+1534,Hannah King,hannah.king@protonmail.com,36,Female,Dublin,2022-03-15,Basic,Organic
+1535,Sebastian Anderson,sebastian.anderson@icloud.com,30,Male,London,2022-10-05,Premium,Referral
+1536,Mia Walker,mia.walker@hotmail.com,33,Female,Chicago,2022-01-24,Basic,Organic
+1537,David Miller,david.miller@yahoo.com,32,Male,New York,2023-04-30,Standard,Organic
+1538,David Brown,david.brown@outlook.com,37,Male,New York,2023-02-04,Basic,Organic
+1539,Sebastian Jones,sebastian.jones@yahoo.com,35,Male,Los Angeles,2022-02-05,Standard,Referral
+1540,Lucas Clark,lucas.clark@protonmail.com,47,Male,Toronto,2022-05-19,Premium,Paid
+1541,Connor Clark,connor.clark@icloud.com,40,Male,Sydney,2023-03-22,Standard,Paid
+1542,Noah Lewis,noah.lewis@protonmail.com,29,Male,New York,2022-11-12,Basic,Organic
+1543,James Walker,james.walker@yahoo.com,31,Male,Boston,2022-01-09,Standard,Paid
+1544,Charlotte Smith,charlotte.smith@hotmail.com,42,Female,Vancouver,2022-01-08,Standard,Organic
+1545,Hannah Moore,hannah.moore@yahoo.com,28,Female,Manchester,2023-02-04,Premium,Organic
+1546,Sebastian Davis,sebastian.davis@protonmail.com,41,Male,Sydney,2022-10-06,Basic,Referral
+1547,Hannah Miller,hannah.miller@gmail.com,28,Female,Austin,2023-04-12,Standard,Organic
+1548,Emma Taylor,emma.taylor@gmail.com,28,Female,Stockholm,2022-01-23,Basic,Organic
+1549,Oliver Smith,oliver.smith@yahoo.com,26,Male,New York,2022-08-11,Basic,Organic
+1550,Grace Clark,grace.clark1@gmail.com,31,Female,Dublin,2022-05-30,Basic,Referral
+1551,Lucas Garcia,lucas.garcia@yahoo.com,45,Male,Austin,2023-01-26,Premium,Organic
+1552,Sophia Moore,sophia.moore@hotmail.com,30,Female,Singapore,2022-07-23,Standard,Referral
+1553,Emma Lewis,emma.lewis@hotmail.com,38,Female,Austin,2022-11-27,Basic,Referral
+1554,Elin Walker,elin.walker@gmail.com,30,Female,London,2022-07-23,Basic,Organic
+1555,Ashley Davis,ashley.davis@icloud.com,33,Female,New York,2022-10-10,Standard,Organic
+1556,Michael Allen,michael.allen1@hotmail.com,38,Male,Los Angeles,2022-04-02,Basic,Paid
+1557,Amelia King,amelia.king@gmail.com,25,Female,London,2023-07-04,Standard,Organic
+1558,Lars King,lars.king@outlook.com,42,Male,San Francisco,2022-07-17,Basic,Organic
+1559,Isabella Johnson,isabella.johnson@hotmail.com,39,Female,Toronto,2023-07-10,Standard,Organic
+1560,Noah Taylor,noah.taylor@icloud.com,34,Male,Sydney,2023-09-06,Premium,Paid
+1561,Ryan Clark,ryan.clark@outlook.com,42,Male,Toronto,2023-04-10,Basic,Paid
+1562,Daniel Smith,daniel.smith@protonmail.com,44,Male,Berlin,2022-09-02,Basic,Organic
+1563,Ashley Miller,ashley.miller@protonmail.com,38,Other,Berlin,2022-06-07,Standard,Organic
+1564,Ashley Brown,ashley.brown1@icloud.com,26,Female,Dublin,2022-05-13,Basic,Organic
+1565,Matthew Brown,matthew.brown@gmail.com,36,Male,Dublin,2023-05-17,Standard,Referral
+1566,Noah Davis,noah.davis@protonmail.com,39,Male,New York,2022-08-02,Standard,Social
+1567,Lauren King,lauren.king@gmail.com,32,Female,Berlin,2023-03-02,Premium,Referral
+1568,Connor Wilson,connor.wilson@protonmail.com,25,Male,New York,2022-11-08,Basic,Organic
+1569,Ashley Davis,ashley.davis@protonmail.com,32,Female,Chicago,2022-09-12,Standard,Social
+1570,Elin Martin,elin.martin@icloud.com,27,Female,London,2023-01-02,Standard,Referral
+1571,Chris Garcia,chris.garcia@yahoo.com,35,Male,Denver,2022-06-11,Standard,Paid
+1572,Amelia Hall,amelia.hall@outlook.com,43,Female,San Francisco,2023-03-17,Premium,Organic
+1573,Lars Miller,lars.miller@hotmail.com,41,Male,Melbourne,2022-09-18,Basic,Paid
+1574,Sarah Johnson,sarah.johnson@outlook.com,36,Female,Denver,2022-11-06,Basic,Social
+1575,Liam Smith,liam.smith@icloud.com,42,Male,Melbourne,2023-06-08,Standard,Social
+1576,Michael Clark,michael.clark@outlook.com,28,Male,Austin,2023-08-20,Basic,Organic
+1577,Felix Moore,felix.moore@protonmail.com,46,Male,Manchester,2022-11-29,Standard,Organic
+1578,Mia Brown,mia.brown@protonmail.com,37,Female,New York,2023-08-14,Basic,Referral
+1579,Amelia Thomas,amelia.thomas1@hotmail.com,47,Female,Los Angeles,2022-08-21,Standard,Referral
+1580,Chloe Johnson,chloe.johnson@outlook.com,35,Female,Austin,2023-08-02,Basic,Paid
+1581,Michael Wright,michael.wright@icloud.com,53,Male,Zurich,2023-09-02,Standard,Organic
+1582,Ethan Jones,ethan.jones@yahoo.com,31,Male,Boston,2022-02-20,Standard,Organic
+1583,Jack Jones,jack.jones@yahoo.com,34,Male,Chicago,2023-02-09,Standard,Organic
+1584,Ingrid Davis,ingrid.davis@yahoo.com,26,Female,Berlin,2022-11-28,Standard,Paid
+1585,Jack Martin,jack.martin@outlook.com,31,Male,Seattle,2023-09-01,Standard,Referral
+1586,Noah Young,noah.young@hotmail.com,37,Male,San Francisco,2022-08-28,Basic,Organic
+1587,Jessica Brown,jessica.brown@icloud.com,25,Female,Melbourne,2022-06-01,Premium,Referral
+1588,Chris Anderson,chris.anderson@hotmail.com,34,Male,Seattle,2023-07-05,Basic,Paid
+1589,Elin Lewis,elin.lewis@protonmail.com,40,Female,Los Angeles,2022-01-19,Basic,Social
+1590,Isabella Garcia,isabella.garcia@gmail.com,30,Female,Berlin,2023-09-25,Basic,Paid
+1591,Jessica Moore,jessica.moore@icloud.com,30,Female,Dublin,2023-01-04,Premium,Organic
+1592,Chloe Davis,chloe.davis@hotmail.com,34,Female,London,2022-11-20,Standard,Paid
+1593,Matthew Walker,matthew.walker@hotmail.com,35,Male,Manchester,2022-02-10,Basic,Paid
+1594,Ethan Garcia,ethan.garcia@gmail.com,31,Male,Seattle,2022-11-06,Basic,Social
+1595,Emily King,emily.king@outlook.com,44,Female,Sydney,2022-01-31,Premium,Social
+1596,Liam Moore,liam.moore@icloud.com,28,Male,Manchester,2023-06-18,Premium,Paid
+1597,Sophia Martin,sophia.martin@yahoo.com,36,Female,San Francisco,2022-11-16,Premium,Organic
+1598,Emma King,emma.king@yahoo.com,36,Female,London,2022-07-27,Premium,Organic
+1599,Ingrid Jones,ingrid.jones@hotmail.com,53,Female,Zurich,2022-05-29,Standard,Paid
+1600,David Hall,david.hall@protonmail.com,48,Male,Los Angeles,2022-11-22,Premium,Organic
+1601,Liam Martin,liam.martin@hotmail.com,31,Male,Berlin,2022-10-08,Basic,Organic
+1602,James Young,james.young@protonmail.com,30,Male,Toronto,2022-08-25,Standard,Organic
+1603,David Lewis,david.lewis@yahoo.com,34,Male,Vancouver,2023-01-18,Basic,Organic
+1604,Daniel Miller,daniel.miller@yahoo.com,24,Male,Berlin,2022-01-16,Premium,Social
+1605,Matthew Miller,matthew.miller@gmail.com,28,Male,Stockholm,2023-03-26,Premium,Paid
+1606,Oliver Davis,oliver.davis@hotmail.com,32,Male,New York,2023-01-25,Standard,Organic
+1607,Mia Young,mia.young@protonmail.com,35,Female,Sydney,2022-02-09,Standard,Paid
+1608,Emily Davis,emily.davis@protonmail.com,35,Female,Zurich,2022-02-10,Standard,Paid
+1609,Emily Miller,emily.miller1@hotmail.com,32,Female,Austin,2022-10-20,Standard,Paid
+1610,Emily Walker,emily.walker@yahoo.com,33,Female,London,2022-04-03,Standard,Organic
+1611,Elin Jones,elin.jones@hotmail.com,33,Female,Boston,2022-07-03,Standard,Referral
+1612,Lauren Williams,lauren.williams@outlook.com,31,Female,London,2022-06-17,Standard,Organic
+1613,Oliver King,oliver.king@outlook.com,26,Male,London,2023-06-08,Standard,Organic
+1614,Emily Garcia,emily.garcia@outlook.com,36,Female,London,2022-06-03,Basic,Organic
+1615,Emily Martin,emily.martin@outlook.com,31,Female,Berlin,2023-04-02,Basic,Organic
+1616,Emma Smith,emma.smith@protonmail.com,41,Female,New York,2023-05-25,Premium,Paid
+1617,Lucas Davis,lucas.davis@yahoo.com,36,Male,Boston,2023-02-24,Basic,Paid
+1618,Lars Wilson,lars.wilson@protonmail.com,37,Male,Amsterdam,2022-08-01,Basic,Organic
+1619,Emily Jones,emily.jones@gmail.com,38,Female,Dublin,2022-11-02,Basic,Organic
+1620,Daniel Garcia,daniel.garcia1@outlook.com,37,Male,London,2023-09-02,Standard,Paid
+1621,Ingrid Thomas,ingrid.thomas@gmail.com,26,Other,Austin,2023-01-13,Premium,Referral
+1622,Elin Williams,elin.williams@outlook.com,34,Female,Los Angeles,2022-10-09,Basic,Paid
+1623,Matthew Young,matthew.young@gmail.com,27,Male,Manchester,2023-06-26,Premium,Paid
+1624,Charlotte Martin,charlotte.martin@protonmail.com,43,Female,Austin,2023-08-12,Premium,Organic
+1625,Felix Lewis,felix.lewis1@icloud.com,37,Male,Boston,2022-07-04,Premium,Organic
+1626,Matthew Smith,matthew.smith@gmail.com,24,Male,Vancouver,2022-05-01,Standard,Organic
+1627,Hannah Martin,hannah.martin@gmail.com,31,Female,Toronto,2022-08-06,Basic,Organic
+1628,David Anderson,david.anderson@outlook.com,34,Male,Seattle,2022-01-07,Basic,Organic
+1629,Felix Young,felix.young@gmail.com,43,Male,Chicago,2022-12-13,Premium,Paid
+1630,Michael King,michael.king@yahoo.com,34,Male,Vancouver,2023-07-04,Premium,Paid
+1631,Emily Walker,emily.walker@outlook.com,36,Female,London,2023-07-23,Standard,Organic
+1632,Grace Williams,grace.williams@yahoo.com,30,Female,New York,2023-01-20,Standard,Referral
+1633,Chloe Garcia,chloe.garcia@protonmail.com,27,Female,Berlin,2022-11-12,Standard,Organic
+1634,Jack Williams,jack.williams@hotmail.com,44,Male,Seattle,2022-11-06,Basic,Organic
+1635,Michael Miller,michael.miller@gmail.com,33,Male,New York,2023-05-10,Premium,Organic
+1636,Lucas Walker,lucas.walker1@outlook.com,28,Male,Sydney,2023-06-13,Standard,Organic
+1637,Lauren Moore,lauren.moore@icloud.com,44,Female,Los Angeles,2022-11-15,Premium,Paid
+1638,Jessica Taylor,jessica.taylor@hotmail.com,45,Female,Los Angeles,2022-11-16,Basic,Referral
+1639,Emma Taylor,emma.taylor@yahoo.com,29,Female,Austin,2022-11-23,Standard,Paid
+1640,Daniel Wilson,daniel.wilson@gmail.com,24,Male,Vancouver,2023-06-11,Basic,Paid
+1641,Isabella Jones,isabella.jones@icloud.com,42,Female,Toronto,2022-06-25,Basic,Paid
+1642,Oliver Johnson,oliver.johnson@yahoo.com,24,Male,Sydney,2022-02-21,Basic,Organic
+1643,Daniel Young,daniel.young@protonmail.com,37,Male,London,2023-04-02,Standard,Organic
+1644,Elin Williams,elin.williams@hotmail.com,36,Female,New York,2023-04-25,Basic,Organic
+1645,Lauren Lewis,lauren.lewis@yahoo.com,48,Female,Los Angeles,2023-09-24,Basic,Organic
+1646,Liam Taylor,liam.taylor1@hotmail.com,24,Male,Boston,2022-12-26,Standard,Referral
+1647,Noah Young,noah.young@protonmail.com,27,Male,Los Angeles,2022-04-20,Basic,Paid
+1648,Elin Clark,elin.clark@hotmail.com,36,Female,Chicago,2022-09-07,Standard,Social
+1649,Liam Miller,liam.miller@icloud.com,36,Male,Berlin,2023-03-22,Standard,Organic
+1650,Olivia Wright,olivia.wright@icloud.com,26,Female,Melbourne,2023-08-11,Premium,Organic
+1651,Amelia Hall,amelia.hall@gmail.com,42,Female,Los Angeles,2023-02-20,Basic,Organic
+1652,Chloe Taylor,chloe.taylor@hotmail.com,37,Female,New York,2022-08-11,Premium,Referral
+1653,Sarah Jones,sarah.jones@icloud.com,28,Female,Denver,2023-02-04,Standard,Paid
+1654,Liam Anderson,liam.anderson1@icloud.com,31,Male,Melbourne,2023-03-22,Standard,Social
+1655,Ingrid Smith,ingrid.smith@protonmail.com,51,Other,San Francisco,2022-05-11,Premium,Organic
+1656,Emily Smith,emily.smith@icloud.com,35,Female,Zurich,2022-04-23,Premium,Referral
+1657,Felix Moore,felix.moore@icloud.com,31,Male,San Francisco,2023-01-26,Basic,Organic
+1658,Ryan Miller,ryan.miller@protonmail.com,32,Male,Melbourne,2023-03-04,Basic,Social
+1659,Megan Smith,megan.smith@gmail.com,37,Female,Los Angeles,2023-05-14,Standard,Social
+1660,Ryan King,ryan.king@hotmail.com,44,Male,Sydney,2023-09-11,Premium,Paid
+1661,Jack Hall,jack.hall@hotmail.com,32,Male,Chicago,2023-03-11,Standard,Paid
+1662,Sophia Walker,sophia.walker@outlook.com,32,Female,Toronto,2023-01-11,Basic,Organic
+1663,Noah Brown,noah.brown@protonmail.com,34,Male,London,2022-05-26,Standard,Paid
+1664,Isabella Clark,isabella.clark@protonmail.com,26,Female,Sydney,2022-04-01,Basic,Paid
+1665,Jessica Wright,jessica.wright@icloud.com,35,Female,Toronto,2023-09-20,Basic,Organic
+1666,Freya Clark,freya.clark@protonmail.com,46,Female,Toronto,2022-12-06,Basic,Social
+1667,Charlotte Garcia,charlotte.garcia@gmail.com,39,Female,Vancouver,2022-11-08,Standard,Paid
+1668,Lucas Allen,lucas.allen@yahoo.com,36,Male,London,2022-10-26,Premium,Paid
+1669,David Jones,david.jones@protonmail.com,26,Male,Berlin,2022-09-16,Basic,Organic
+1670,Sarah Brown,sarah.brown@protonmail.com,28,Female,Vancouver,2022-06-04,Standard,Organic
+1671,Andrew Lewis,andrew.lewis@yahoo.com,42,Male,Sydney,2022-12-18,Premium,Social
+1672,Megan Lewis,megan.lewis1@hotmail.com,29,Female,San Francisco,2022-06-21,Basic,Referral
+1673,Sebastian Wilson,sebastian.wilson@gmail.com,25,Male,Boston,2023-05-03,Basic,Referral
+1674,Elin Davis,elin.davis@hotmail.com,38,Female,San Francisco,2022-09-26,Basic,Referral
+1675,Oliver Moore,oliver.moore@icloud.com,31,Male,Denver,2022-02-12,Basic,Paid
+1676,Jack Young,jack.young@icloud.com,44,Male,Seattle,2022-10-01,Premium,Organic
+1677,Lauren Wright,lauren.wright@icloud.com,29,Female,London,2022-07-19,Standard,Paid
+1678,Sebastian Hall,sebastian.hall@gmail.com,38,Other,Dublin,2022-01-13,Basic,Paid
+1679,Grace Davis,grace.davis1@outlook.com,30,Female,New York,2023-09-27,Basic,Social
+1680,Emma Young,emma.young@icloud.com,27,Female,Stockholm,2022-03-30,Premium,Organic
+1681,Mia Garcia,mia.garcia@gmail.com,39,Female,Austin,2023-04-24,Standard,Organic
+1682,Joshua Martin,joshua.martin@icloud.com,46,Male,Berlin,2022-11-28,Basic,Referral
+1683,Michael Moore,michael.moore@hotmail.com,31,Male,New York,2022-09-29,Basic,Organic
+1684,Ethan Young,ethan.young2@icloud.com,34,Other,Los Angeles,2023-03-18,Basic,Paid
+1685,Isabella Brown,isabella.brown@gmail.com,26,Female,Toronto,2022-09-14,Standard,Organic
+1686,Sebastian King,sebastian.king1@gmail.com,38,Male,Austin,2022-12-04,Premium,Paid
+1687,Freya Lewis,freya.lewis@hotmail.com,32,Female,Manchester,2022-03-13,Standard,Organic
+1688,Freya Brown,freya.brown@protonmail.com,35,Female,Singapore,2022-12-08,Standard,Paid
+1689,Jessica Thomas,jessica.thomas@protonmail.com,44,Female,Seattle,2023-04-16,Standard,Organic
+1690,Lars Johnson,lars.johnson@hotmail.com,38,Male,Austin,2023-02-04,Premium,Paid
+1691,David King,david.king@hotmail.com,40,Male,Los Angeles,2022-07-17,Basic,Social
+1692,Ethan Williams,ethan.williams@protonmail.com,37,Male,Boston,2023-04-06,Premium,Organic
+1693,Liam Johnson,liam.johnson@hotmail.com,27,Male,Amsterdam,2023-06-20,Standard,Paid
+1694,Megan Allen,megan.allen@yahoo.com,47,Female,New York,2022-05-25,Standard,Organic
+1695,Zoe Johnson,zoe.johnson@yahoo.com,39,Female,Los Angeles,2022-06-26,Standard,Social
+1696,Ashley Clark,ashley.clark@protonmail.com,28,Female,Vancouver,2022-04-19,Basic,Paid
+1697,Jessica Miller,jessica.miller1@outlook.com,42,Female,Zurich,2023-02-16,Basic,Social
+1698,Megan Taylor,megan.taylor@yahoo.com,41,Female,Vancouver,2022-12-10,Basic,Organic
+1699,Olivia Thomas,olivia.thomas1@yahoo.com,33,Female,Melbourne,2022-02-11,Basic,Referral
+1700,Chloe Garcia,chloe.garcia@gmail.com,45,Female,New York,2022-01-08,Basic,Organic
+1701,Charlotte Martin,charlotte.martin@icloud.com,42,Female,Berlin,2022-05-10,Basic,Paid
+1702,Hannah Davis,hannah.davis@yahoo.com,37,Female,New York,2022-07-04,Standard,Paid
+1703,Tyler Thomas,tyler.thomas@hotmail.com,23,Male,Chicago,2022-05-01,Premium,Social
+1704,Elin Walker,elin.walker@yahoo.com,33,Female,Vancouver,2022-08-02,Basic,Organic
+1705,Freya Lewis,freya.lewis@yahoo.com,28,Female,Melbourne,2022-02-25,Standard,Organic
+1706,Liam Young,liam.young1@gmail.com,27,Male,New York,2023-07-05,Basic,Referral
+1707,Chris Williams,chris.williams@yahoo.com,39,Male,Vancouver,2022-11-30,Basic,Referral
+1708,Sophia Brown,sophia.brown@outlook.com,29,Female,Chicago,2023-02-27,Premium,Organic
+1709,Lucas Allen,lucas.allen@hotmail.com,25,Male,San Francisco,2022-08-10,Premium,Paid
+1710,Ryan Clark,ryan.clark@icloud.com,29,Male,Seattle,2022-10-04,Basic,Organic
+1711,Emily Wilson,emily.wilson@yahoo.com,27,Female,Boston,2023-03-05,Basic,Organic
+1712,Zoe Garcia,zoe.garcia@icloud.com,48,Female,Sydney,2023-08-15,Premium,Referral
+1713,Henrik Lewis,henrik.lewis@yahoo.com,36,Male,Dublin,2022-10-13,Basic,Paid
+1714,Sophia Taylor,sophia.taylor@hotmail.com,36,Female,Sydney,2023-08-29,Premium,Social
+1715,Hannah Johnson,hannah.johnson@gmail.com,52,Female,Manchester,2023-06-01,Basic,Paid
+1716,Chris Clark,chris.clark@hotmail.com,29,Male,Toronto,2022-01-13,Standard,Paid
+1717,Noah Anderson,noah.anderson1@icloud.com,54,Male,New York,2022-11-09,Basic,Paid
+1718,Mia Smith,mia.smith@hotmail.com,33,Female,Los Angeles,2023-02-20,Basic,Referral
+1719,Sarah King,sarah.king1@hotmail.com,45,Female,Seattle,2022-02-03,Basic,Referral
+1720,Zoe Hall,zoe.hall@protonmail.com,41,Female,Berlin,2022-03-24,Standard,Organic
+1721,Ingrid Wright,ingrid.wright@outlook.com,45,Female,Los Angeles,2023-01-10,Standard,Organic
+1722,Sebastian Hall,sebastian.hall@icloud.com,26,Male,London,2022-07-29,Basic,Organic
+1723,Freya Allen,freya.allen@icloud.com,29,Female,Berlin,2022-08-19,Basic,Referral
+1724,Hannah Wilson,hannah.wilson1@gmail.com,32,Female,Boston,2023-05-29,Standard,Organic
+1725,Elin Anderson,elin.anderson@hotmail.com,37,Female,Amsterdam,2022-03-09,Basic,Referral
+1726,Ethan Garcia,ethan.garcia@outlook.com,49,Male,New York,2022-06-18,Basic,Paid
+1727,Matthew Walker,matthew.walker@icloud.com,24,Male,San Francisco,2023-07-09,Premium,Paid
+1728,Sebastian Smith,sebastian.smith@outlook.com,29,Male,New York,2022-08-26,Premium,Paid
+1729,Felix Taylor,felix.taylor@icloud.com,37,Male,Seattle,2023-08-31,Standard,Paid
+1730,Lauren Anderson,lauren.anderson@protonmail.com,27,Female,Berlin,2022-06-25,Standard,Organic
+1731,Tyler Johnson,tyler.johnson@yahoo.com,31,Male,Boston,2022-06-20,Standard,Organic
+1732,Olivia Garcia,olivia.garcia@icloud.com,39,Female,London,2022-06-07,Basic,Organic
+1733,Freya Jones,freya.jones1@outlook.com,32,Other,Chicago,2022-02-05,Standard,Social
+1734,Oliver Hall,oliver.hall@yahoo.com,35,Male,Los Angeles,2022-01-26,Basic,Paid
+1735,Oliver Taylor,oliver.taylor@yahoo.com,23,Male,Manchester,2023-06-04,Basic,Referral
+1736,Tyler Allen,tyler.allen@icloud.com,28,Male,Toronto,2023-03-29,Basic,Organic
+1737,Michael Jones,michael.jones@icloud.com,35,Male,Austin,2023-02-16,Standard,Organic
+1738,Liam Johnson,liam.johnson@protonmail.com,37,Male,Toronto,2022-08-16,Standard,Referral
+1739,David Hall,david.hall@hotmail.com,38,Male,Stockholm,2023-06-09,Basic,Paid
+1740,Ingrid Johnson,ingrid.johnson@icloud.com,32,Female,Los Angeles,2023-03-14,Basic,Organic
+1741,Noah Anderson,noah.anderson@hotmail.com,44,Male,New York,2023-03-31,Standard,Paid
+1742,Daniel Martin,daniel.martin@icloud.com,45,Male,Los Angeles,2023-08-25,Standard,Organic
+1743,Henrik Taylor,henrik.taylor@gmail.com,47,Male,Vancouver,2023-01-20,Basic,Paid
+1744,Hannah Garcia,hannah.garcia@protonmail.com,33,Female,Toronto,2022-05-21,Basic,Referral
+1745,Lucas Johnson,lucas.johnson@outlook.com,43,Male,Austin,2023-07-27,Standard,Organic
+1746,Megan Wilson,megan.wilson@outlook.com,48,Female,Dublin,2023-04-29,Basic,Paid
+1747,Daniel Lewis,daniel.lewis@icloud.com,37,Male,New York,2022-10-11,Standard,Social
+1748,Grace Allen,grace.allen@hotmail.com,36,Female,Sydney,2023-05-03,Premium,Referral
+1749,Felix Smith,felix.smith@outlook.com,28,Male,New York,2022-11-24,Standard,Paid
+1750,Michael Wilson,michael.wilson@outlook.com,33,Male,Melbourne,2022-12-31,Basic,Organic
+1751,Jessica Walker,jessica.walker@yahoo.com,41,Female,Chicago,2022-04-07,Standard,Organic
+1752,Liam Wright,liam.wright@outlook.com,30,Male,London,2023-01-07,Basic,Paid
+1753,Sarah Jones,sarah.jones@protonmail.com,30,Female,Berlin,2023-02-26,Basic,Social
+1754,Ryan Walker,ryan.walker@yahoo.com,43,Male,Amsterdam,2023-07-27,Standard,Referral
+1755,Elin Hall,elin.hall@icloud.com,40,Female,Los Angeles,2023-04-17,Premium,Organic
+1756,James Lewis,james.lewis@outlook.com,31,Male,Seattle,2023-03-29,Premium,Paid
+1757,Amelia Garcia,amelia.garcia@icloud.com,31,Female,Berlin,2022-05-02,Basic,Referral
+1758,Andrew Anderson,andrew.anderson@yahoo.com,29,Male,Zurich,2023-03-12,Standard,Referral
+1759,Lucas Martin,lucas.martin@gmail.com,29,Male,New York,2023-06-10,Standard,Paid
+1760,Emily Williams,emily.williams@outlook.com,38,Female,Berlin,2022-05-07,Premium,Organic
+1761,Olivia Wright,olivia.wright@outlook.com,24,Female,Los Angeles,2022-10-12,Premium,Organic
+1762,Henrik Young,henrik.young@yahoo.com,34,Male,New York,2023-08-16,Standard,Paid
+1763,Charlotte Garcia,charlotte.garcia@protonmail.com,23,Female,Manchester,2022-08-08,Premium,Referral
+1764,Felix Garcia,felix.garcia@hotmail.com,38,Male,Los Angeles,2022-12-30,Premium,Paid
+1765,Hannah Brown,hannah.brown@outlook.com,27,Female,Los Angeles,2022-05-20,Standard,Organic
+1766,Michael Williams,michael.williams@outlook.com,34,Male,San Francisco,2023-04-13,Standard,Organic
+1767,Sophia Davis,sophia.davis@protonmail.com,32,Other,Zurich,2023-03-15,Basic,Organic
+1768,Freya Wright,freya.wright1@yahoo.com,23,Female,London,2022-04-18,Basic,Paid
+1769,Ashley Jones,ashley.jones@hotmail.com,32,Female,Vancouver,2022-04-15,Standard,Referral
+1770,Noah Miller,noah.miller@outlook.com,29,Male,Dublin,2023-02-18,Basic,Referral
+1771,Isabella Allen,isabella.allen@protonmail.com,30,Female,Berlin,2023-02-14,Basic,Paid
+1772,Freya Walker,freya.walker@outlook.com,28,Female,Boston,2022-05-06,Basic,Paid
+1773,Megan Smith,megan.smith1@icloud.com,25,Female,New York,2022-01-28,Premium,Organic
+1774,Megan Anderson,megan.anderson@protonmail.com,37,Female,Berlin,2023-06-17,Standard,Referral
+1775,Lucas Lewis,lucas.lewis@protonmail.com,30,Male,Seattle,2023-07-08,Standard,Social
+1776,Jack Brown,jack.brown@hotmail.com,33,Male,Dublin,2023-03-30,Standard,Organic
+1777,Charlotte Garcia,charlotte.garcia@hotmail.com,33,Female,Austin,2023-02-03,Standard,Organic
+1778,Elin Wright,elin.wright@protonmail.com,36,Female,Boston,2022-06-10,Standard,Organic
+1779,Ethan Young,ethan.young@icloud.com,31,Male,Zurich,2022-11-25,Basic,Paid
+1780,Noah Thomas,noah.thomas@icloud.com,36,Male,Berlin,2022-12-16,Basic,Paid
+1781,Olivia Thomas,olivia.thomas@gmail.com,38,Other,Chicago,2022-11-16,Standard,Social
+1782,Tyler Brown,tyler.brown@outlook.com,28,Male,Denver,2022-02-08,Standard,Referral
+1783,Hannah Wilson,hannah.wilson1@icloud.com,34,Female,New York,2022-11-21,Basic,Organic
+1784,Freya Brown,freya.brown@icloud.com,38,Female,Seattle,2023-05-30,Premium,Paid
+1785,Tyler Thomas,tyler.thomas1@yahoo.com,34,Male,Dublin,2022-03-19,Premium,Paid
+1786,Michael Anderson,michael.anderson@protonmail.com,32,Male,Chicago,2022-04-05,Standard,Paid
+1787,Isabella Williams,isabella.williams@protonmail.com,42,Female,Boston,2022-08-03,Basic,Organic
+1788,Ingrid Anderson,ingrid.anderson@hotmail.com,38,Female,Austin,2023-03-01,Basic,Paid
+1789,Lars Garcia,lars.garcia@gmail.com,37,Male,Denver,2022-07-11,Standard,Organic
+1790,Isabella Wilson,isabella.wilson@icloud.com,35,Other,Vancouver,2023-03-21,Premium,Referral
+1791,Matthew Thomas,matthew.thomas@hotmail.com,28,Male,Los Angeles,2022-11-04,Premium,Paid
+1792,Jessica King,jessica.king@yahoo.com,43,Female,Austin,2022-10-21,Standard,Organic
+1793,Chloe Davis,chloe.davis@gmail.com,28,Female,New York,2022-11-14,Standard,Paid
+1794,Sebastian Johnson,sebastian.johnson@yahoo.com,28,Male,Los Angeles,2022-09-22,Standard,Organic
+1795,Emily Lewis,emily.lewis@gmail.com,25,Female,Sydney,2022-11-18,Standard,Referral
+1796,Hannah Thomas,hannah.thomas@icloud.com,38,Female,New York,2022-05-24,Basic,Paid
+1797,Ashley Walker,ashley.walker@icloud.com,43,Female,Melbourne,2023-06-22,Basic,Referral
+1798,Chris Taylor,chris.taylor@outlook.com,43,Male,Manchester,2022-08-30,Premium,Organic
+1799,Matthew Wilson,matthew.wilson@hotmail.com,32,Male,Sydney,2022-02-27,Standard,Organic
+1800,Amelia Hall,amelia.hall@hotmail.com,34,Female,Chicago,2022-10-12,Premium,Social
+1801,Noah Anderson,noah.anderson@gmail.com,37,Male,Sydney,2022-02-05,Premium,Paid
+1802,Sophia Wilson,sophia.wilson@protonmail.com,32,Female,London,2023-01-07,Premium,Paid
+1803,Sophia Clark,sophia.clark@hotmail.com,23,Female,Stockholm,2022-09-19,Basic,Social
+1804,Charlotte Miller,charlotte.miller1@hotmail.com,37,Female,Sydney,2023-02-21,Standard,Organic
+1805,Lucas Lewis,lucas.lewis@icloud.com,32,Male,Dublin,2023-03-09,Premium,Referral
+1806,Isabella Walker,isabella.walker@gmail.com,31,Female,Vancouver,2023-07-15,Standard,Paid
+1807,Michael King,michael.king@icloud.com,28,Male,San Francisco,2022-05-20,Basic,Organic
+1808,Felix Williams,felix.williams@gmail.com,28,Male,Denver,2022-05-14,Premium,Paid
+1809,Amelia Clark,amelia.clark@hotmail.com,44,Female,Los Angeles,2022-06-27,Standard,Referral
+1810,Emma Williams,emma.williams@hotmail.com,32,Female,San Francisco,2023-01-22,Premium,Referral
+1811,James Hall,james.hall@icloud.com,37,Male,Chicago,2022-04-02,Premium,Organic
+1812,Olivia Johnson,olivia.johnson1@protonmail.com,33,Female,Austin,2022-04-02,Premium,Organic
+1813,Sarah Walker,sarah.walker@hotmail.com,41,Female,Melbourne,2023-05-22,Basic,Referral
+1814,Joshua Anderson,joshua.anderson@icloud.com,34,Male,Los Angeles,2022-07-31,Standard,Social
+1815,Matthew Martin,matthew.martin@yahoo.com,32,Male,Los Angeles,2022-10-25,Premium,Organic
+1816,Andrew Thomas,andrew.thomas@protonmail.com,38,Male,Boston,2022-01-11,Standard,Referral
+1817,Megan Wright,megan.wright@yahoo.com,39,Other,London,2023-09-04,Basic,Organic
+1818,Liam Davis,liam.davis@hotmail.com,46,Male,Singapore,2023-09-05,Standard,Referral
+1819,Henrik Young,henrik.young1@outlook.com,50,Male,London,2022-05-16,Premium,Paid
+1820,Isabella Garcia,isabella.garcia@protonmail.com,34,Female,Seattle,2023-04-25,Basic,Organic
+1821,Megan Wilson,megan.wilson@gmail.com,31,Female,Zurich,2023-05-27,Premium,Referral
+1822,Hannah Anderson,hannah.anderson@outlook.com,37,Female,Berlin,2022-09-28,Standard,Paid
+1823,Lucas Jones,lucas.jones@protonmail.com,43,Male,London,2023-03-27,Basic,Organic
+1824,Michael Lewis,michael.lewis@outlook.com,28,Male,Boston,2022-04-29,Premium,Social
+1825,Noah Hall,noah.hall@hotmail.com,33,Male,Los Angeles,2022-06-01,Basic,Organic
+1826,Olivia Garcia,olivia.garcia1@protonmail.com,42,Female,Toronto,2023-08-23,Basic,Social
+1827,Felix Garcia,felix.garcia1@gmail.com,30,Male,Boston,2022-04-07,Premium,Organic
+1828,Ashley Moore,ashley.moore@outlook.com,36,Female,Stockholm,2022-11-28,Basic,Organic
+1829,Freya Clark,freya.clark@icloud.com,48,Female,Vancouver,2022-01-06,Basic,Organic
+1830,Lauren Taylor,lauren.taylor@icloud.com,54,Female,Sydney,2023-08-06,Basic,Referral
+1831,Charlotte Taylor,charlotte.taylor@gmail.com,40,Female,Toronto,2023-09-09,Basic,Organic
+1832,Ethan Williams,ethan.williams@gmail.com,43,Male,Los Angeles,2023-02-17,Basic,Referral
+1833,Ashley Anderson,ashley.anderson@hotmail.com,42,Female,Manchester,2022-11-14,Premium,Paid
+1834,Chris Thomas,chris.thomas1@yahoo.com,34,Male,Sydney,2023-05-03,Basic,Paid
+1835,Jack Thomas,jack.thomas@protonmail.com,29,Male,London,2022-04-06,Basic,Organic
+1836,Andrew King,andrew.king@icloud.com,39,Male,Melbourne,2023-06-24,Standard,Paid
+1837,Jack Williams,jack.williams1@outlook.com,28,Male,Los Angeles,2022-11-04,Premium,Paid
+1838,Michael Hall,michael.hall@gmail.com,46,Male,Denver,2023-06-07,Basic,Organic
+1839,Mia Wilson,mia.wilson@outlook.com,30,Female,New York,2023-05-31,Basic,Referral
+1840,Daniel Moore,daniel.moore@gmail.com,26,Male,Sydney,2022-11-01,Basic,Referral
+1841,Lauren Young,lauren.young@outlook.com,31,Female,Melbourne,2022-07-11,Basic,Organic
+1842,Henrik Wright,henrik.wright@gmail.com,33,Other,New York,2023-02-09,Basic,Organic
+1843,Ethan Wright,ethan.wright@icloud.com,36,Male,Boston,2023-09-26,Premium,Paid
+1844,Chloe Anderson,chloe.anderson@gmail.com,27,Female,New York,2022-04-25,Premium,Paid
+1845,James Miller,james.miller@hotmail.com,37,Male,London,2023-03-23,Premium,Referral
+1846,Jessica Anderson,jessica.anderson@hotmail.com,28,Female,San Francisco,2022-04-30,Basic,Organic
+1847,Freya Lewis,freya.lewis@gmail.com,44,Female,Toronto,2022-07-26,Basic,Referral
+1848,Liam Smith,liam.smith@gmail.com,37,Male,Manchester,2023-03-02,Premium,Referral
+1849,Elin Anderson,elin.anderson1@hotmail.com,32,Female,Denver,2023-09-19,Premium,Social
+1850,Sophia Johnson,sophia.johnson@protonmail.com,24,Female,Toronto,2023-07-21,Basic,Referral
+1851,Lucas Brown,lucas.brown@hotmail.com,37,Male,London,2023-04-05,Standard,Organic
+1852,Matthew Lewis,matthew.lewis@outlook.com,33,Male,Denver,2023-08-25,Premium,Organic
+1853,Lauren Jones,lauren.jones@outlook.com,39,Female,San Francisco,2023-03-03,Premium,Paid
+1854,Freya Garcia,freya.garcia@protonmail.com,29,Female,London,2022-03-30,Standard,Organic
+1855,Connor Lewis,connor.lewis@gmail.com,41,Male,Melbourne,2023-05-21,Basic,Organic
+1856,James Thomas,james.thomas1@outlook.com,38,Male,Los Angeles,2023-05-31,Basic,Organic
+1857,Connor Davis,connor.davis@gmail.com,35,Male,Boston,2022-12-15,Standard,Referral
+1858,Elin Wilson,elin.wilson@yahoo.com,44,Female,Sydney,2023-09-11,Standard,Referral
+1859,Lauren Clark,lauren.clark@gmail.com,50,Female,Berlin,2023-09-17,Standard,Social
+1860,Emily Walker,emily.walker1@yahoo.com,37,Female,Sydney,2023-01-06,Basic,Organic
+1861,Henrik Lewis,henrik.lewis@icloud.com,44,Male,Los Angeles,2023-01-08,Basic,Organic
+1862,Lauren Martin,lauren.martin@gmail.com,30,Female,Amsterdam,2022-12-16,Basic,Organic
+1863,Jack Thomas,jack.thomas@icloud.com,38,Male,Los Angeles,2023-06-27,Basic,Organic
+1864,Hannah Martin,hannah.martin@hotmail.com,48,Female,Denver,2023-01-06,Premium,Paid
+1865,Ingrid Williams,ingrid.williams@gmail.com,31,Female,San Francisco,2022-06-18,Basic,Organic
+1866,Sebastian Jones,sebastian.jones@protonmail.com,25,Male,London,2023-06-17,Premium,Paid
+1867,Elin Anderson,elin.anderson@icloud.com,40,Female,Sydney,2022-01-09,Premium,Social
+1868,Megan Moore,megan.moore@hotmail.com,37,Female,Sydney,2023-09-26,Standard,Paid
+1869,Chloe Miller,chloe.miller@outlook.com,26,Female,Denver,2023-02-04,Standard,Referral
+1870,Lars Anderson,lars.anderson1@gmail.com,34,Male,Austin,2022-12-15,Standard,Organic
+1871,Lars Allen,lars.allen@outlook.com,29,Male,Berlin,2023-03-09,Premium,Organic
+1872,Noah Wilson,noah.wilson@icloud.com,34,Male,Los Angeles,2022-05-08,Basic,Paid
+1873,Liam Davis,liam.davis@icloud.com,51,Male,Toronto,2023-07-01,Premium,Organic
+1874,Felix Wright,felix.wright@yahoo.com,39,Male,Denver,2022-09-11,Basic,Paid
+1875,Noah Clark,noah.clark@gmail.com,28,Male,San Francisco,2023-02-26,Basic,Organic
+1876,Freya Miller,freya.miller@hotmail.com,26,Female,London,2023-02-17,Standard,Paid
+1877,Joshua Allen,joshua.allen@hotmail.com,37,Male,Singapore,2023-05-17,Standard,Paid
+1878,Henrik Jones,henrik.jones1@icloud.com,33,Male,Stockholm,2023-06-10,Premium,Organic
+1879,Lucas Johnson,lucas.johnson@icloud.com,28,Male,Toronto,2022-05-02,Standard,Paid
+1880,Felix Anderson,felix.anderson@gmail.com,35,Male,Los Angeles,2022-11-09,Premium,Organic
+1881,Ryan Jones,ryan.jones@protonmail.com,33,Male,Melbourne,2022-11-09,Premium,Organic
+1882,Freya Smith,freya.smith@gmail.com,35,Female,New York,2022-02-15,Basic,Paid
+1883,Amelia Moore,amelia.moore@hotmail.com,43,Female,Dublin,2022-05-16,Standard,Paid
+1884,Oliver Wright,oliver.wright@hotmail.com,28,Male,Manchester,2022-04-02,Standard,Paid
+1885,Andrew Moore,andrew.moore@outlook.com,35,Male,Stockholm,2023-03-30,Standard,Paid
+1886,Sarah Allen,sarah.allen@icloud.com,42,Female,London,2023-07-29,Standard,Paid
+1887,Connor Hall,connor.hall@protonmail.com,40,Male,Stockholm,2023-06-19,Basic,Paid
+1888,Ashley Wright,ashley.wright@protonmail.com,28,Female,New York,2022-07-30,Basic,Referral
+1889,Lauren Williams,lauren.williams@protonmail.com,36,Female,San Francisco,2022-02-16,Standard,Social
+1890,Daniel Martin,daniel.martin@gmail.com,44,Male,Austin,2022-09-21,Basic,Social
+1891,Charlotte Jones,charlotte.jones@yahoo.com,30,Female,New York,2022-11-11,Premium,Paid
+1892,Liam Garcia,liam.garcia@gmail.com,39,Male,Austin,2022-04-12,Basic,Paid
+1893,Ethan Brown,ethan.brown@gmail.com,29,Male,Berlin,2023-08-24,Basic,Paid
+1894,Ashley Wilson,ashley.wilson@gmail.com,31,Female,Toronto,2022-03-09,Standard,Paid
+1895,James Wilson,james.wilson@protonmail.com,49,Male,London,2022-09-10,Standard,Paid
+1896,Felix Martin,felix.martin@hotmail.com,26,Male,London,2022-07-28,Standard,Organic
+1897,Olivia Davis,olivia.davis@protonmail.com,48,Female,Stockholm,2023-07-23,Standard,Organic
+1898,Connor Anderson,connor.anderson@icloud.com,50,Male,New York,2023-05-09,Basic,Organic
+1899,Grace King,grace.king@yahoo.com,36,Female,Denver,2022-02-16,Basic,Paid
+1900,David Moore,david.moore@icloud.com,27,Male,Los Angeles,2023-07-24,Premium,Referral
+1901,Henrik Taylor,henrik.taylor@icloud.com,48,Male,London,2023-04-09,Basic,Paid
+1902,Matthew Clark,matthew.clark@protonmail.com,31,Male,Melbourne,2022-05-17,Standard,Organic
+1903,James Wright,james.wright1@hotmail.com,35,Male,London,2023-05-16,Standard,Paid
+1904,Jessica Hall,jessica.hall@gmail.com,45,Female,Amsterdam,2023-04-01,Standard,Organic
+1905,Zoe Thomas,zoe.thomas@hotmail.com,28,Female,Berlin,2022-01-09,Basic,Organic
+1906,James Davis,james.davis@icloud.com,24,Male,Austin,2023-01-02,Basic,Referral
+1907,Sophia Davis,sophia.davis@hotmail.com,49,Female,New York,2023-05-20,Premium,Referral
+1908,Matthew King,matthew.king@hotmail.com,27,Male,Austin,2023-05-28,Standard,Paid
+1909,Mia Wright,mia.wright@icloud.com,36,Female,Los Angeles,2023-08-26,Basic,Organic
+1910,Felix Davis,felix.davis@protonmail.com,40,Male,Austin,2022-01-24,Premium,Paid
+1911,Isabella Wright,isabella.wright@protonmail.com,45,Female,New York,2023-03-14,Standard,Social
+1912,Liam Martin,liam.martin1@outlook.com,27,Male,Denver,2023-05-23,Basic,Referral
+1913,Sophia Johnson,sophia.johnson@outlook.com,46,Female,Denver,2022-11-20,Basic,Organic
+1914,Felix Smith,felix.smith@icloud.com,29,Male,London,2022-03-18,Premium,Organic
+1915,David King,david.king@icloud.com,27,Male,Boston,2022-01-25,Standard,Paid
+1916,Joshua Davis,joshua.davis@gmail.com,34,Male,Stockholm,2022-02-25,Premium,Paid
+1917,David Young,david.young1@hotmail.com,41,Male,Vancouver,2023-08-16,Basic,Social
+1918,Chloe Taylor,chloe.taylor@icloud.com,26,Female,Los Angeles,2023-03-29,Basic,Paid
+1919,Chris Wright,chris.wright@gmail.com,35,Male,Austin,2023-01-26,Basic,Paid
+1920,Connor Wright,connor.wright@protonmail.com,23,Male,San Francisco,2023-03-15,Premium,Paid
+1921,James Clark,james.clark@protonmail.com,31,Male,Chicago,2022-04-16,Basic,Referral
+1922,Emma Allen,emma.allen@yahoo.com,37,Female,Austin,2023-03-08,Standard,Paid
+1923,Ryan Johnson,ryan.johnson1@yahoo.com,31,Male,San Francisco,2023-01-02,Basic,Referral
+1924,Megan Lewis,megan.lewis@outlook.com,36,Female,Austin,2022-01-09,Standard,Paid
+1925,Andrew Walker,andrew.walker1@gmail.com,33,Male,Chicago,2022-07-25,Standard,Organic
+1926,Matthew Wright,matthew.wright@hotmail.com,39,Male,Zurich,2023-09-07,Standard,Referral
+1927,Amelia Young,amelia.young@outlook.com,33,Female,Los Angeles,2023-04-11,Premium,Social
+1928,James King,james.king@yahoo.com,39,Male,Boston,2022-08-07,Basic,Referral
+1929,Amelia Moore,amelia.moore@yahoo.com,32,Female,Amsterdam,2022-01-07,Basic,Organic
+1930,Chris Jones,chris.jones@outlook.com,33,Male,London,2023-01-04,Basic,Organic
+1931,Daniel Davis,daniel.davis@outlook.com,39,Male,Seattle,2023-07-22,Basic,Organic
+1932,Joshua Brown,joshua.brown@gmail.com,43,Male,Los Angeles,2022-04-24,Basic,Organic
+1933,Noah Thomas,noah.thomas1@yahoo.com,48,Male,Zurich,2023-03-21,Premium,Organic
+1934,Ryan Miller,ryan.miller@yahoo.com,35,Male,London,2022-11-22,Standard,Social
+1935,Michael Young,michael.young@protonmail.com,29,Male,Denver,2022-06-02,Basic,Organic
+1936,Megan Walker,megan.walker@protonmail.com,45,Female,Chicago,2022-03-25,Standard,Referral
+1937,Olivia Walker,olivia.walker@hotmail.com,40,Female,London,2023-06-06,Basic,Paid
+1938,Noah Walker,noah.walker@icloud.com,34,Male,Stockholm,2023-05-01,Basic,Paid
+1939,Mia King,mia.king@gmail.com,29,Female,Sydney,2023-04-08,Premium,Organic
+1940,Ethan Allen,ethan.allen@yahoo.com,47,Male,Seattle,2023-07-18,Basic,Referral
+1941,Henrik Thomas,henrik.thomas@yahoo.com,36,Male,Boston,2023-09-29,Basic,Paid
+1942,Noah Lewis,noah.lewis@outlook.com,30,Male,New York,2023-03-29,Basic,Paid
+1943,David Anderson,david.anderson@protonmail.com,34,Male,London,2022-10-11,Premium,Organic
+1944,Michael Hall,michael.hall@yahoo.com,31,Male,London,2022-09-14,Basic,Referral
+1945,Isabella Miller,isabella.miller@icloud.com,36,Female,Los Angeles,2023-07-11,Premium,Organic
+1946,Noah Moore,noah.moore1@protonmail.com,40,Male,New York,2023-06-09,Premium,Social
+1947,Sophia Davis,sophia.davis@icloud.com,40,Female,Boston,2023-06-13,Standard,Paid
+1948,Oliver Taylor,oliver.taylor@gmail.com,31,Male,Chicago,2023-03-04,Basic,Paid
+1949,Grace Jones,grace.jones@protonmail.com,44,Female,Austin,2022-01-10,Standard,Paid
+1950,Andrew Martin,andrew.martin@hotmail.com,38,Male,San Francisco,2023-07-05,Basic,Paid
+1951,Emily Jones,emily.jones@yahoo.com,50,Female,Singapore,2023-08-05,Standard,Paid
+1952,Chloe Moore,chloe.moore@yahoo.com,48,Female,New York,2023-01-31,Basic,Organic
+1953,Lauren King,lauren.king@outlook.com,26,Female,Los Angeles,2023-07-21,Basic,Referral
+1954,Sarah Garcia,sarah.garcia@yahoo.com,26,Female,Stockholm,2022-10-18,Basic,Organic
+1955,Lauren Johnson,lauren.johnson@outlook.com,35,Female,Los Angeles,2023-02-25,Basic,Social
+1956,Jack Lewis,jack.lewis@icloud.com,26,Male,Stockholm,2022-07-31,Basic,Organic
+1957,Lucas Garcia,lucas.garcia@protonmail.com,36,Male,Austin,2022-07-27,Standard,Paid
+1958,James Jones,james.jones@hotmail.com,26,Male,San Francisco,2022-09-10,Standard,Social
+1959,Lauren Clark,lauren.clark@protonmail.com,25,Female,New York,2023-04-13,Basic,Referral
+1960,Chloe Young,chloe.young@yahoo.com,33,Female,Los Angeles,2023-09-25,Standard,Paid
+1961,Olivia Allen,olivia.allen@gmail.com,32,Female,Melbourne,2022-09-03,Premium,Organic
+1962,Elin Anderson,elin.anderson1@gmail.com,39,Female,Manchester,2022-08-11,Premium,Paid
+1963,Ashley Thomas,ashley.thomas@gmail.com,40,Female,Denver,2022-11-30,Basic,Organic
+1964,Michael Clark,michael.clark@gmail.com,26,Male,London,2023-04-18,Basic,Referral
+1965,Chloe Johnson,chloe.johnson@gmail.com,30,Female,London,2022-05-20,Basic,Referral
+1966,David Williams,david.williams@protonmail.com,38,Male,Manchester,2023-03-25,Basic,Referral
+1967,Olivia Smith,olivia.smith@protonmail.com,27,Female,Austin,2023-07-02,Standard,Organic
+1968,Sarah Wright,sarah.wright@outlook.com,28,Female,Seattle,2022-08-10,Standard,Referral
+1969,Lauren Johnson,lauren.johnson@icloud.com,42,Female,London,2022-04-16,Basic,Organic
+1970,James Johnson,james.johnson@hotmail.com,41,Male,Melbourne,2023-01-19,Premium,Organic
+1971,James Smith,james.smith@outlook.com,42,Male,London,2022-03-06,Basic,Referral
+1972,Olivia Garcia,olivia.garcia@gmail.com,33,Female,Los Angeles,2022-12-01,Basic,Paid
+1973,Elin Moore,elin.moore@hotmail.com,27,Female,Chicago,2023-01-01,Basic,Organic
+1974,Sarah Moore,sarah.moore@yahoo.com,33,Female,New York,2022-10-13,Standard,Organic
+1975,Matthew Martin,matthew.martin@outlook.com,41,Male,Boston,2022-04-15,Standard,Referral
+1976,Mia Garcia,mia.garcia@outlook.com,49,Female,Vancouver,2023-02-02,Standard,Social
+1977,Amelia Garcia,amelia.garcia1@icloud.com,31,Female,Dublin,2023-05-09,Basic,Organic
+1978,Lauren Moore,lauren.moore@protonmail.com,37,Female,Chicago,2023-08-25,Standard,Organic
+1979,Chris Anderson,chris.anderson@yahoo.com,40,Male,Berlin,2023-09-27,Basic,Organic
+1980,Matthew Jones,matthew.jones@hotmail.com,29,Male,New York,2023-09-05,Premium,Paid
+1981,Megan Wilson,megan.wilson1@icloud.com,41,Female,New York,2023-03-01,Standard,Organic
+1982,Liam Taylor,liam.taylor@yahoo.com,29,Male,New York,2022-09-12,Premium,Paid
+1983,Ethan Walker,ethan.walker1@yahoo.com,33,Male,New York,2023-05-19,Basic,Organic
+1984,Megan Miller,megan.miller@yahoo.com,26,Female,Vancouver,2022-07-29,Basic,Organic
+1985,Charlotte Garcia,charlotte.garcia@icloud.com,29,Female,San Francisco,2023-09-13,Basic,Organic
+1986,Sebastian Miller,sebastian.miller@outlook.com,44,Male,Boston,2023-01-04,Basic,Organic
+1987,Henrik Young,henrik.young@icloud.com,33,Male,Los Angeles,2023-05-09,Basic,Organic
+1988,Charlotte Young,charlotte.young1@yahoo.com,35,Female,Los Angeles,2023-01-25,Standard,Paid
+1989,Connor Lewis,connor.lewis1@outlook.com,28,Male,Boston,2022-06-08,Premium,Organic
+1990,Grace Lewis,grace.lewis@hotmail.com,47,Female,Melbourne,2023-01-18,Basic,Organic
+1991,Ryan Martin,ryan.martin@gmail.com,52,Other,Los Angeles,2023-08-03,Basic,Referral
+1992,Grace Walker,grace.walker@icloud.com,34,Female,London,2022-03-01,Standard,Social
+1993,Sophia Lewis,sophia.lewis@gmail.com,46,Female,Seattle,2022-01-29,Standard,Paid
+1994,Oliver Wright,oliver.wright@yahoo.com,30,Male,Vancouver,2022-06-15,Basic,Referral
+1995,Chloe Moore,chloe.moore1@protonmail.com,50,Female,New York,2022-07-13,Premium,Organic
+1996,Tyler Walker,tyler.walker@protonmail.com,38,Male,San Francisco,2022-11-12,Standard,Referral
+1997,Jessica Brown,jessica.brown1@protonmail.com,41,Female,Seattle,2022-05-27,Basic,Organic
+1998,Charlotte Smith,charlotte.smith@yahoo.com,42,Female,New York,2022-03-13,Standard,Paid
+1999,Tyler Martin,tyler.martin@yahoo.com,28,Male,Chicago,2022-05-18,Basic,Organic
+2000,Lauren Allen,lauren.allen@yahoo.com,29,Female,New York,2022-07-07,Premium,Organic
